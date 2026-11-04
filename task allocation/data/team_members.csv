@@ -1,0 +1,10 @@
+member_name,skills
+alice johnson,"javascript,typescript,react,angular,css,figma,bootstrap,ui,frontend"
+brian kim,"docker,kubernetes,jenkins,ansible,terraform,ci/cd,aws,prometheus,monitoring,bash"
+jatin raj,"django,api,node.js,spring boot,rest,postgresql,redis,jwt,oauth"
+pooja agarwal,"pytorch,tensorflow,scikit-learn,keras,nlp,nltk,python,pandas,opencv"
+reema desai,"python,tableau,r,pandas,matplotlib,statistics,jupyter,data pipeline"
+nikhil singh,"postgresql,mysql,mongodb,redis,sql,cassandra,sqlite,oracle,elasticsearch"
+pretty,"pytest,selenium,jest,cypress,junit,jmeter,testing library,mocha,chai"
+shraddha,"figma,adobe xd,sketch,wcag,usertesting,css,bootstrap,ui,wireframe"
+krishna,"aws,azure,gcp,firebase,heroku,docker,kubernetes,serverless,s3,lambda"

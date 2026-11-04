@@ -1,0 +1,11 @@
+task_name,category,deadline_days
+Build login API endpoint,backend,4
+Set up CI/CD pipeline,devops,3
+Design onboarding screen,ui/ux design,5
+Train sentiment analysis model,ai,7
+Fix crash on app startup,testing,1
+Create sales dashboard,data science,5
+Deploy app to AWS,cloud,3
+Migrate database to PostgreSQL,database,4
+Write API documentation,documentation,6
+Build user profile page,frontend,5

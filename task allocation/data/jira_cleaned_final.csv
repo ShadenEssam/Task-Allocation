@@ -1,0 +1,1234 @@
+task_name,task_category,priority_score,deadline_days,task_assignee,project_name,project_type,status
+implement task dashboard,backend,1,2,brian kim,backendapi,software,progress
+add dark mode feature,frontend,2,5,shraddha,web portal,software,done
+design splash screen,frontend,1,2,alice johnson,mobileapp,software,review
+design splash screen,frontend,4,4,pooja agarwal,aiengine,software,done
+revamp login ui,frontend,4,1,alice johnson,devopstooling,software,review
+api return err,backend,2,4,pooja agarwal,backendapi,devops,progress
+revamp login ui,frontend,1,1,jatin raj,web portal,ops,review
+network latency issue,devops,4,1,brian kim,web portal,research,progress
+add task reminder feature,backend,4,4,brian kim,infrasupport,software,review
+add dark mode feature,frontend,4,5,reema desai,mobileapp,devops,review
+add task reminder feature,backend,2,1,alice johnson,devopstooling,software,progress
+server cpu usage spike,devops,1,4,krishna,infrasupport,devops,progress
+add dark mode feature,frontend,4,4,reema desai,aiengine,research,review
+add forgot password,backend,3,2,nikhil singh,web portal,software,done
+automate report generatio,data science,2,4,reema desai,aiengine,software,done
+research ml model,ai,2,4,jatin raj,devopstooling,software,done
+research ml model,ai,1,2,alice johnson,web portal,software,review
+research ml model,ai,4,1,brian kim,devopstooling,software,review
+server cpu usage spike,devops,3,1,reema desai,backendapi,software,progress
+api return err,backend,3,5,jatin raj,web portal,software,done
+login button working,frontend,3,4,nikhil singh,web portal,research,progress
+network latency issue,devops,2,1,pooja agarwal,mobileapp,software,progress
+data inconsistency log,data science,2,5,reema desai,mobileapp,devops,done
+research ml model,ai,3,5,alice johnson,infrasupport,software,done
+automate report generatio,data science,2,4,shraddha,devopstooling,software,review
+add task reminder feature,backend,2,5,jatin raj,devopstooling,software,review
+update privacy policy page,frontend,1,1,nikhil singh,aiengine,software,progress
+automate report generatio,data science,1,2,alice johnson,mobileapp,research,done
+revamp login ui,frontend,2,1,shraddha,mobileapp,devops,review
+add forgot password,backend,1,5,reema desai,mobileapp,ops,progress
+login button working,frontend,3,5,brian kim,devopstooling,software,done
+add dark mode feature,frontend,2,2,alice johnson,infrasupport,software,progress
+data inconsistency log,data science,4,4,alice johnson,devopstooling,software,review
+create jenkins pipeline,devops,3,1,krishna,aiengine,software,progress
+design splash screen,frontend,4,2,nikhil singh,backendapi,ops,review
+update privacy policy page,frontend,4,1,shraddha,infrasupport,software,review
+create jenkins pipeline,devops,3,5,reema desai,aiengine,software,done
+server cpu usage spike,devops,3,2,jatin raj,mobileapp,software,progress
+research ml model,ai,3,4,nikhil singh,aiengine,devops,progress
+research ml model,ai,1,4,reema desai,backendapi,mlmodel,review
+design splash screen,frontend,2,2,reema desai,mobileapp,software,review
+api return err,backend,2,4,alice johnson,infrasupport,software,done
+network latency issue,devops,2,1,krishna,backendapi,ops,done
+automate report generatio,data science,1,4,pretty,web portal,software,done
+add forgot password,backend,3,5,nikhil singh,infrasupport,devops,progress
+implement task dashboard,backend,2,4,reema desai,web portal,software,done
+add task reminder feature,backend,1,5,alice johnson,web portal,software,done
+update privacy policy page,frontend,1,5,reema desai,infrasupport,devops,progress
+server cpu usage spike,devops,4,5,brian kim,mobileapp,software,review
+add task reminder feature,backend,4,2,krishna,web portal,software,done
+update privacy policy page,frontend,4,1,alice johnson,web portal,software,progress
+add forgot password,backend,2,4,alice johnson,mobileapp,devops,done
+add task reminder feature,data science,3,4,nikhil singh,web portal,research,done
+implement task dashboard,backend,3,4,alice johnson,infrasupport,software,done
+create jenkins pipeline,devops,1,2,alice johnson,mobileapp,software,done
+automate report generatio,data science,1,4,reema desai,web portal,software,progress
+research ml model,ai,3,5,alice johnson,mobileapp,ops,review
+update privacy policy page,frontend,4,2,jatin raj,aiengine,software,done
+add forgot password,backend,4,4,pretty,devopstooling,software,review
+add forgot password,backend,1,4,brian kim,aiengine,software,done
+automate report generatio,data science,4,4,jatin raj,web portal,ops,done
+data inconsistency log,data science,4,1,brian kim,mobileapp,mlmodel,progress
+data inconsistency log,data science,4,2,nikhil singh,backendapi,software,review
+network latency issue,devops,3,5,jatin raj,web portal,mlmodel,review
+research ml model,ai,2,1,pooja agarwal,infrasupport,mlmodel,done
+revamp login ui,frontend,2,2,alice johnson,infrasupport,devops,review
+update privacy policy page,frontend,4,1,alice johnson,infrasupport,software,progress
+api return err,backend,1,2,shraddha,backendapi,software,done
+implement task dashboard,ai,4,1,brian kim,mobileapp,mlmodel,review
+api return err,backend,4,4,alice johnson,backendapi,software,progress
+add task reminder feature,backend,4,2,jatin raj,aiengine,ops,review
+add task reminder feature,backend,3,5,alice johnson,web portal,software,progress
+add forgot password,backend,3,4,pooja agarwal,devopstooling,software,review
+login button working,frontend,1,1,reema desai,mobileapp,software,progress
+login button working,frontend,1,5,alice johnson,infrasupport,software,progress
+server cpu usage spike,devops,2,2,alice johnson,web portal,software,done
+api return err,backend,1,2,nikhil singh,mobileapp,software,done
+automate report generatio,data science,4,4,brian kim,mobileapp,devops,review
+data inconsistency log,data science,1,5,jatin raj,backendapi,research,done
+login button working,frontend,4,2,krishna,backendapi,software,progress
+create jenkins pipeline,devops,1,5,nikhil singh,devopstooling,ops,progress
+network latency issue,devops,2,1,jatin raj,aiengine,software,review
+create jenkins pipeline,devops,2,1,pretty,mobileapp,software,review
+automate report generatio,data science,1,5,alice johnson,web portal,ops,done
+implement task dashboard,backend,3,1,reema desai,aiengine,software,review
+implement task dashboard,data science,4,1,krishna,web portal,research,review
+research ml model,ai,2,4,jatin raj,aiengine,devops,progress
+add task reminder feature,backend,4,2,jatin raj,aiengine,software,progress
+add dark mode feature,frontend,2,5,brian kim,devopstooling,software,review
+server cpu usage spike,devops,4,1,nikhil singh,web portal,research,review
+server cpu usage spike,devops,4,2,brian kim,web portal,mlmodel,review
+revamp login ui,frontend,2,1,jatin raj,aiengine,devops,review
+network latency issue,devops,1,4,pretty,mobileapp,software,progress
+automate report generatio,data science,4,5,pooja agarwal,infrasupport,devops,progress
+add forgot password,backend,1,2,jatin raj,web portal,software,review
+login button working,frontend,3,2,nikhil singh,infrasupport,software,review
+design splash screen,frontend,1,2,jatin raj,backendapi,software,progress
+login button working,frontend,4,4,alice johnson,web portal,research,review
+api return err,backend,4,5,pooja agarwal,aiengine,software,review
+add dark mode feature,frontend,2,1,alice johnson,infrasupport,software,done
+create jenkins pipeline,devops,1,2,nikhil singh,web portal,software,done
+network latency issue,devops,2,5,alice johnson,backendapi,devops,done
+revamp login ui,frontend,2,4,nikhil singh,backendapi,research,progress
+implement task dashboard,backend,4,1,reema desai,mobileapp,software,done
+automate report generatio,data science,2,5,jatin raj,infrasupport,software,review
+server cpu usage spike,devops,3,1,shraddha,web portal,software,done
+add forgot password,backend,2,1,alice johnson,devopstooling,software,progress
+create jenkins pipeline,devops,4,2,pretty,devopstooling,software,review
+design splash screen,frontend,4,4,reema desai,web portal,software,done
+automate report generatio,data science,2,1,krishna,aiengine,devops,progress
+research ml model,ai,2,5,nikhil singh,web portal,devops,review
+api return err,backend,2,2,reema desai,mobileapp,devops,review
+research ml model,ai,1,4,brian kim,web portal,software,review
+add dark mode feature,frontend,1,4,brian kim,web portal,software,progress
+network latency issue,devops,4,2,nikhil singh,mobileapp,research,review
+design splash screen,frontend,2,4,pooja agarwal,infrasupport,software,review
+implement task dashboard,backend,2,5,alice johnson,infrasupport,software,progress
+data inconsistency log,data science,2,2,brian kim,web portal,mlmodel,progress
+create jenkins pipeline,devops,2,4,brian kim,mobileapp,software,progress
+design splash screen,frontend,4,1,pretty,mobileapp,software,review
+design splash screen,frontend,1,1,brian kim,aiengine,research,progress
+add dark mode feature,frontend,3,1,alice johnson,web portal,research,done
+revamp login ui,frontend,4,5,nikhil singh,aiengine,mlmodel,done
+network latency issue,devops,2,4,jatin raj,web portal,software,done
+api return err,backend,2,4,brian kim,aiengine,mlmodel,done
+update privacy policy page,frontend,1,5,nikhil singh,backendapi,software,done
+data inconsistency log,data science,2,4,nikhil singh,web portal,mlmodel,done
+implement task dashboard,ai,1,1,nikhil singh,devopstooling,mlmodel,review
+login button working,frontend,4,2,reema desai,infrasupport,software,progress
+update privacy policy page,frontend,3,4,alice johnson,backendapi,software,done
+add dark mode feature,frontend,3,2,jatin raj,mobileapp,ops,done
+revamp login ui,frontend,1,2,shraddha,backendapi,ops,done
+implement task dashboard,backend,1,5,reema desai,backendapi,software,progress
+update privacy policy page,frontend,4,4,jatin raj,devopstooling,devops,done
+add task reminder feature,data science,1,1,brian kim,mobileapp,research,progress
+design splash screen,frontend,1,1,pooja agarwal,aiengine,ops,review
+data inconsistency log,data science,1,1,alice johnson,devopstooling,research,done
+revamp login ui,frontend,3,1,brian kim,infrasupport,ops,done
+design splash screen,frontend,3,4,pretty,aiengine,ops,progress
+create jenkins pipeline,devops,4,5,pooja agarwal,web portal,software,review
+add dark mode feature,frontend,1,1,pretty,mobileapp,software,progress
+automate report generatio,data science,2,2,nikhil singh,backendapi,software,progress
+revamp login ui,frontend,2,5,pretty,backendapi,research,progress
+api return err,backend,3,2,alice johnson,infrasupport,research,review
+network latency issue,devops,4,5,brian kim,infrasupport,software,progress
+update privacy policy page,frontend,1,5,pretty,mobileapp,software,done
+automate report generatio,data science,4,1,alice johnson,web portal,software,review
+add forgot password,backend,2,5,brian kim,aiengine,mlmodel,progress
+automate report generatio,data science,1,1,jatin raj,infrasupport,research,progress
+revamp login ui,frontend,4,5,nikhil singh,aiengine,software,progress
+data inconsistency log,data science,4,2,jatin raj,web portal,ops,review
+login button working,frontend,3,2,brian kim,infrasupport,software,done
+network latency issue,devops,2,1,jatin raj,mobileapp,devops,progress
+create jenkins pipeline,devops,3,4,nikhil singh,web portal,software,progress
+login button working,frontend,4,1,reema desai,aiengine,software,review
+network latency issue,devops,2,5,nikhil singh,mobileapp,software,review
+automate report generatio,data science,3,2,pretty,aiengine,software,review
+add task reminder feature,backend,1,5,brian kim,mobileapp,software,review
+api return err,backend,3,1,reema desai,mobileapp,software,review
+research ml model,ai,3,4,brian kim,mobileapp,devops,progress
+login button working,frontend,3,1,alice johnson,web portal,ops,review
+design splash screen,frontend,2,1,pooja agarwal,devopstooling,ops,review
+add forgot password,backend,3,4,brian kim,backendapi,software,progress
+add dark mode feature,frontend,3,4,krishna,web portal,software,done
+revamp login ui,frontend,4,2,krishna,backendapi,software,done
+server cpu usage spike,devops,2,2,krishna,web portal,mlmodel,done
+revamp login ui,frontend,2,4,jatin raj,backendapi,software,done
+network latency issue,devops,4,2,reema desai,backendapi,software,progress
+add forgot password,backend,2,5,pretty,devopstooling,research,review
+add task reminder feature,backend,1,1,brian kim,devopstooling,software,progress
+revamp login ui,frontend,2,1,shraddha,backendapi,mlmodel,review
+automate report generatio,data science,2,4,alice johnson,mobileapp,software,review
+implement task dashboard,ai,3,2,pretty,mobileapp,mlmodel,review
+data inconsistency log,data science,2,4,alice johnson,aiengine,research,done
+server cpu usage spike,devops,2,4,brian kim,infrasupport,software,progress
+update privacy policy page,frontend,3,5,nikhil singh,aiengine,software,review
+automate report generatio,data science,1,5,reema desai,mobileapp,devops,done
+login button working,frontend,1,1,brian kim,mobileapp,mlmodel,progress
+design splash screen,frontend,1,5,alice johnson,aiengine,ops,done
+design splash screen,frontend,2,5,brian kim,mobileapp,mlmodel,done
+login button working,frontend,3,5,nikhil singh,mobileapp,devops,review
+automate report generatio,data science,3,2,brian kim,mobileapp,mlmodel,review
+create jenkins pipeline,devops,2,2,brian kim,web portal,software,done
+api return err,backend,4,4,jatin raj,backendapi,software,done
+update privacy policy page,frontend,1,2,alice johnson,web portal,mlmodel,review
+network latency issue,devops,2,4,pooja agarwal,web portal,devops,progress
+data inconsistency log,data science,1,1,brian kim,web portal,devops,done
+add forgot password,backend,3,2,pooja agarwal,web portal,software,review
+automate report generatio,data science,2,2,shraddha,aiengine,software,progress
+add task reminder feature,backend,1,5,brian kim,mobileapp,software,done
+api return err,backend,4,1,shraddha,devopstooling,research,progress
+implement task dashboard,backend,4,4,jatin raj,infrasupport,software,review
+design splash screen,frontend,3,2,jatin raj,backendapi,software,progress
+add dark mode feature,frontend,4,4,alice johnson,web portal,mlmodel,done
+revamp login ui,frontend,1,1,pooja agarwal,mobileapp,software,review
+add forgot password,backend,1,4,nikhil singh,infrasupport,software,progress
+design splash screen,frontend,2,4,reema desai,web portal,research,done
+design splash screen,frontend,3,2,jatin raj,mobileapp,devops,review
+revamp login ui,frontend,2,5,pooja agarwal,backendapi,mlmodel,done
+server cpu usage spike,devops,3,4,reema desai,mobileapp,devops,review
+design splash screen,frontend,4,4,alice johnson,mobileapp,research,done
+add forgot password,backend,1,2,alice johnson,web portal,software,review
+login button working,frontend,4,5,brian kim,backendapi,software,progress
+login button working,frontend,2,1,nikhil singh,infrasupport,software,review
+api return err,backend,1,4,reema desai,web portal,software,progress
+update privacy policy page,frontend,1,2,brian kim,aiengine,software,progress
+server cpu usage spike,devops,2,4,brian kim,web portal,software,progress
+implement task dashboard,backend,3,5,krishna,backendapi,software,progress
+revamp login ui,frontend,3,4,alice johnson,aiengine,devops,progress
+add forgot password,backend,1,5,alice johnson,aiengine,software,review
+research ml model,ai,2,4,alice johnson,backendapi,software,review
+network latency issue,devops,3,4,brian kim,web portal,mlmodel,review
+automate report generatio,data science,3,1,nikhil singh,devopstooling,software,progress
+add forgot password,backend,3,2,brian kim,devopstooling,mlmodel,progress
+automate report generatio,data science,3,1,brian kim,backendapi,software,progress
+create jenkins pipeline,devops,3,1,pooja agarwal,devopstooling,mlmodel,progress
+design splash screen,frontend,3,5,shraddha,web portal,software,review
+add forgot password,backend,2,4,alice johnson,mobileapp,software,progress
+api return err,backend,4,1,krishna,devopstooling,software,review
+research ml model,ai,1,1,pretty,web portal,software,progress
+login button working,frontend,1,1,brian kim,mobileapp,software,done
+add dark mode feature,frontend,1,1,pretty,web portal,mlmodel,done
+automate report generatio,data science,2,1,reema desai,mobileapp,software,review
+add dark mode feature,frontend,2,1,jatin raj,web portal,mlmodel,review
+design splash screen,frontend,3,5,alice johnson,aiengine,research,review
+api return err,backend,1,1,alice johnson,mobileapp,software,review
+network latency issue,devops,4,4,shraddha,aiengine,devops,done
+login button working,frontend,3,1,pooja agarwal,backendapi,devops,review
+update privacy policy page,frontend,1,2,brian kim,devopstooling,mlmodel,done
+design splash screen,frontend,4,2,brian kim,mobileapp,software,review
+login button working,frontend,3,5,alice johnson,aiengine,research,progress
+design splash screen,frontend,3,1,krishna,backendapi,software,done
+add forgot password,backend,2,2,brian kim,web portal,software,review
+research ml model,ai,3,2,alice johnson,mobileapp,software,done
+login button working,frontend,4,5,nikhil singh,aiengine,research,done
+server cpu usage spike,devops,1,1,pretty,devopstooling,software,progress
+implement task dashboard,ai,1,4,alice johnson,backendapi,mlmodel,done
+server cpu usage spike,devops,2,5,nikhil singh,backendapi,mlmodel,progress
+add forgot password,backend,1,1,jatin raj,mobileapp,ops,review
+add dark mode feature,frontend,2,5,reema desai,infrasupport,software,progress
+server cpu usage spike,devops,2,2,brian kim,web portal,ops,done
+implement task dashboard,backend,2,4,jatin raj,infrasupport,software,progress
+add forgot password,backend,3,2,reema desai,web portal,software,review
+design splash screen,frontend,4,5,alice johnson,mobileapp,software,done
+create jenkins pipeline,devops,2,5,nikhil singh,mobileapp,research,progress
+api return err,backend,1,2,brian kim,mobileapp,research,progress
+create jenkins pipeline,devops,2,2,alice johnson,aiengine,software,done
+data inconsistency log,data science,2,2,pretty,web portal,software,progress
+automate report generatio,data science,1,5,shraddha,web portal,ops,review
+research ml model,ai,4,2,reema desai,web portal,software,done
+data inconsistency log,data science,2,5,alice johnson,devopstooling,software,review
+create jenkins pipeline,devops,2,4,shraddha,mobileapp,devops,review
+server cpu usage spike,devops,3,4,pooja agarwal,aiengine,mlmodel,done
+add forgot password,backend,4,5,jatin raj,infrasupport,research,progress
+update privacy policy page,frontend,4,5,alice johnson,mobileapp,software,progress
+update privacy policy page,frontend,3,5,brian kim,mobileapp,devops,review
+network latency issue,devops,2,1,shraddha,aiengine,devops,progress
+add forgot password,backend,2,2,brian kim,web portal,ops,review
+update privacy policy page,frontend,2,2,brian kim,web portal,devops,done
+data inconsistency log,data science,3,4,pooja agarwal,web portal,mlmodel,progress
+research ml model,ai,3,4,nikhil singh,web portal,software,review
+implement task dashboard,devops,3,1,alice johnson,devopstooling,devops,progress
+research ml model,ai,1,2,krishna,web portal,ops,review
+server cpu usage spike,devops,2,1,alice johnson,web portal,software,review
+research ml model,ai,3,2,reema desai,mobileapp,research,done
+automate report generatio,data science,1,5,reema desai,infrasupport,research,progress
+update privacy policy page,frontend,2,4,brian kim,mobileapp,research,progress
+network latency issue,devops,1,4,nikhil singh,web portal,software,progress
+revamp login ui,frontend,3,4,brian kim,infrasupport,software,progress
+add dark mode feature,frontend,4,4,brian kim,infrasupport,software,progress
+add task reminder feature,backend,2,5,alice johnson,aiengine,software,review
+research ml model,ai,2,2,alice johnson,backendapi,software,review
+automate report generatio,data science,4,2,alice johnson,devopstooling,software,review
+automate report generatio,data science,2,2,brian kim,devopstooling,ops,review
+design splash screen,frontend,4,5,reema desai,web portal,software,progress
+add task reminder feature,backend,4,4,alice johnson,devopstooling,software,progress
+research ml model,ai,4,4,pooja agarwal,mobileapp,mlmodel,progress
+research ml model,ai,2,1,brian kim,web portal,research,review
+add task reminder feature,devops,3,5,nikhil singh,web portal,devops,done
+network latency issue,devops,2,5,alice johnson,web portal,software,review
+add forgot password,backend,3,2,shraddha,aiengine,ops,review
+add dark mode feature,frontend,3,5,alice johnson,web portal,software,progress
+implement task dashboard,data science,4,4,pooja agarwal,web portal,research,review
+design splash screen,frontend,1,4,pretty,aiengine,software,done
+implement task dashboard,ai,2,1,reema desai,devopstooling,mlmodel,progress
+data inconsistency log,data science,2,4,alice johnson,infrasupport,software,review
+api return err,backend,3,1,brian kim,backendapi,software,review
+server cpu usage spike,devops,3,4,jatin raj,web portal,software,progress
+data inconsistency log,data science,2,5,brian kim,backendapi,ops,done
+server cpu usage spike,devops,3,2,shraddha,mobileapp,software,done
+add task reminder feature,backend,2,2,shraddha,web portal,software,progress
+add dark mode feature,frontend,1,5,jatin raj,infrasupport,software,review
+automate report generatio,data science,4,5,pooja agarwal,backendapi,devops,review
+update privacy policy page,frontend,2,4,pooja agarwal,aiengine,software,review
+automate report generatio,data science,1,1,nikhil singh,infrasupport,software,progress
+server cpu usage spike,devops,4,2,pooja agarwal,backendapi,software,progress
+add dark mode feature,frontend,4,5,jatin raj,web portal,software,review
+data inconsistency log,data science,4,1,pooja agarwal,mobileapp,research,progress
+revamp login ui,frontend,1,5,shraddha,devopstooling,software,done
+api return err,backend,1,5,alice johnson,mobileapp,mlmodel,review
+update privacy policy page,frontend,2,5,alice johnson,backendapi,ops,done
+api return err,backend,1,5,reema desai,mobileapp,software,progress
+design splash screen,frontend,3,4,pretty,mobileapp,devops,progress
+server cpu usage spike,devops,1,4,jatin raj,aiengine,software,review
+update privacy policy page,frontend,4,1,pretty,backendapi,software,done
+create jenkins pipeline,devops,3,4,brian kim,web portal,software,review
+revamp login ui,frontend,4,1,reema desai,web portal,software,progress
+update privacy policy page,frontend,1,2,jatin raj,backendapi,software,review
+design splash screen,frontend,1,2,shraddha,backendapi,software,review
+revamp login ui,frontend,1,4,jatin raj,web portal,software,progress
+research ml model,ai,1,1,alice johnson,web portal,software,review
+revamp login ui,frontend,4,2,alice johnson,web portal,mlmodel,progress
+design splash screen,frontend,3,5,brian kim,infrasupport,software,progress
+design splash screen,frontend,1,2,brian kim,devopstooling,devops,progress
+design splash screen,frontend,1,1,alice johnson,devopstooling,mlmodel,done
+implement task dashboard,backend,4,4,reema desai,aiengine,ops,done
+design splash screen,frontend,2,5,pooja agarwal,infrasupport,software,review
+add dark mode feature,frontend,1,1,reema desai,devopstooling,software,progress
+implement task dashboard,backend,2,2,alice johnson,devopstooling,ops,done
+add forgot password,backend,4,4,alice johnson,mobileapp,research,review
+add dark mode feature,frontend,2,2,pretty,devopstooling,research,progress
+design splash screen,frontend,1,4,alice johnson,aiengine,software,done
+add forgot password,backend,3,5,brian kim,web portal,mlmodel,done
+api return err,backend,3,1,pooja agarwal,web portal,ops,review
+automate report generatio,data science,3,4,krishna,web portal,software,progress
+update privacy policy page,frontend,1,4,jatin raj,mobileapp,research,progress
+server cpu usage spike,devops,2,5,alice johnson,web portal,software,review
+network latency issue,devops,3,4,alice johnson,aiengine,devops,progress
+api return err,backend,1,4,jatin raj,backendapi,ops,progress
+research ml model,ai,4,1,krishna,mobileapp,mlmodel,review
+design splash screen,frontend,3,1,pretty,web portal,software,review
+network latency issue,devops,3,4,brian kim,infrasupport,ops,progress
+implement task dashboard,backend,2,2,pretty,web portal,software,progress
+design splash screen,frontend,3,4,alice johnson,infrasupport,devops,done
+design splash screen,frontend,1,1,shraddha,web portal,software,progress
+create jenkins pipeline,devops,2,2,brian kim,backendapi,software,review
+add task reminder feature,devops,4,1,jatin raj,infrasupport,devops,done
+add task reminder feature,backend,4,4,brian kim,aiengine,software,done
+research ml model,ai,2,5,reema desai,backendapi,devops,done
+implement task dashboard,backend,2,2,reema desai,infrasupport,software,progress
+design splash screen,frontend,4,4,nikhil singh,devopstooling,research,progress
+research ml model,ai,2,5,alice johnson,infrasupport,devops,progress
+add forgot password,backend,2,2,reema desai,mobileapp,research,progress
+update privacy policy page,frontend,4,2,alice johnson,devopstooling,mlmodel,review
+design splash screen,frontend,3,1,pooja agarwal,web portal,research,done
+add task reminder feature,backend,2,4,brian kim,backendapi,software,review
+create jenkins pipeline,devops,1,5,shraddha,devopstooling,software,progress
+network latency issue,devops,1,2,alice johnson,devopstooling,ops,progress
+automate report generatio,data science,3,1,pooja agarwal,aiengine,devops,review
+create jenkins pipeline,devops,4,4,brian kim,aiengine,software,done
+server cpu usage spike,devops,2,4,nikhil singh,web portal,software,progress
+api return err,backend,3,4,nikhil singh,mobileapp,software,done
+automate report generatio,data science,2,2,reema desai,web portal,devops,done
+server cpu usage spike,devops,4,4,pretty,backendapi,software,done
+revamp login ui,frontend,4,1,pooja agarwal,mobileapp,software,done
+network latency issue,devops,4,2,shraddha,infrasupport,devops,done
+add forgot password,backend,1,1,reema desai,backendapi,devops,progress
+research ml model,ai,1,1,alice johnson,infrasupport,software,review
+add task reminder feature,backend,3,4,reema desai,infrasupport,ops,done
+research ml model,ai,1,1,brian kim,infrasupport,software,review
+data inconsistency log,data science,2,2,alice johnson,web portal,software,progress
+implement task dashboard,backend,1,5,jatin raj,mobileapp,software,review
+design splash screen,frontend,2,1,jatin raj,infrasupport,mlmodel,review
+update privacy policy page,frontend,1,4,nikhil singh,backendapi,ops,progress
+login button working,frontend,3,5,pooja agarwal,mobileapp,ops,progress
+update privacy policy page,frontend,1,1,alice johnson,aiengine,software,progress
+add dark mode feature,frontend,2,1,shraddha,mobileapp,devops,done
+automate report generatio,data science,4,1,jatin raj,backendapi,software,progress
+api return err,backend,3,1,alice johnson,mobileapp,devops,progress
+research ml model,ai,4,2,nikhil singh,aiengine,ops,done
+revamp login ui,frontend,2,2,reema desai,backendapi,devops,review
+add task reminder feature,devops,1,2,alice johnson,web portal,devops,done
+api return err,backend,4,1,alice johnson,backendapi,software,review
+add task reminder feature,devops,2,5,alice johnson,web portal,devops,progress
+network latency issue,devops,4,2,nikhil singh,mobileapp,ops,done
+implement task dashboard,backend,2,4,reema desai,web portal,ops,done
+api return err,backend,4,2,jatin raj,web portal,software,progress
+update privacy policy page,frontend,4,4,alice johnson,mobileapp,software,review
+api return err,backend,2,5,jatin raj,devopstooling,software,progress
+data inconsistency log,data science,2,5,brian kim,web portal,research,review
+login button working,frontend,1,5,nikhil singh,backendapi,software,progress
+api return err,backend,1,2,pretty,web portal,software,review
+implement task dashboard,devops,4,4,shraddha,infrasupport,devops,review
+revamp login ui,frontend,4,1,nikhil singh,mobileapp,software,progress
+automate report generatio,data science,3,5,krishna,infrasupport,software,done
+add task reminder feature,backend,1,5,pooja agarwal,mobileapp,software,progress
+login button working,frontend,2,4,brian kim,mobileapp,software,done
+design splash screen,frontend,2,5,reema desai,backendapi,mlmodel,progress
+update privacy policy page,frontend,4,1,brian kim,web portal,software,review
+add dark mode feature,frontend,3,5,brian kim,mobileapp,research,done
+api return err,backend,4,5,nikhil singh,aiengine,ops,done
+update privacy policy page,frontend,3,1,alice johnson,devopstooling,devops,progress
+add dark mode feature,frontend,1,4,shraddha,mobileapp,software,done
+implement task dashboard,backend,4,4,brian kim,backendapi,software,progress
+add dark mode feature,frontend,1,2,jatin raj,infrasupport,ops,progress
+implement task dashboard,backend,3,2,alice johnson,backendapi,software,review
+research ml model,ai,1,2,alice johnson,aiengine,ops,progress
+api return err,backend,2,2,pooja agarwal,aiengine,mlmodel,review
+add forgot password,backend,3,2,alice johnson,mobileapp,ops,progress
+create jenkins pipeline,devops,1,2,pretty,mobileapp,research,progress
+design splash screen,frontend,3,4,pooja agarwal,mobileapp,devops,done
+api return err,backend,1,5,pooja agarwal,mobileapp,software,done
+network latency issue,devops,2,1,alice johnson,web portal,ops,progress
+add forgot password,backend,4,5,pooja agarwal,mobileapp,research,review
+add task reminder feature,devops,4,4,brian kim,infrasupport,devops,done
+server cpu usage spike,devops,4,2,alice johnson,mobileapp,research,progress
+revamp login ui,frontend,4,4,jatin raj,web portal,devops,done
+add dark mode feature,frontend,4,5,shraddha,mobileapp,devops,done
+add dark mode feature,frontend,2,1,pretty,web portal,software,done
+data inconsistency log,data science,3,5,alice johnson,mobileapp,software,review
+implement task dashboard,ai,1,5,pooja agarwal,infrasupport,mlmodel,done
+server cpu usage spike,devops,4,4,pooja agarwal,aiengine,ops,done
+login button working,frontend,3,1,alice johnson,aiengine,software,review
+add task reminder feature,backend,2,2,brian kim,web portal,software,progress
+create jenkins pipeline,devops,3,1,pretty,infrasupport,software,progress
+design splash screen,frontend,1,2,pooja agarwal,mobileapp,mlmodel,review
+research ml model,ai,3,4,jatin raj,mobileapp,software,review
+revamp login ui,frontend,4,1,reema desai,web portal,mlmodel,done
+server cpu usage spike,devops,2,4,reema desai,aiengine,mlmodel,done
+network latency issue,devops,4,4,brian kim,web portal,software,review
+research ml model,ai,2,1,nikhil singh,infrasupport,devops,review
+add task reminder feature,backend,3,2,reema desai,mobileapp,software,done
+data inconsistency log,data science,2,5,shraddha,aiengine,software,progress
+add task reminder feature,backend,3,2,jatin raj,aiengine,ops,review
+data inconsistency log,data science,3,5,pretty,backendapi,software,done
+automate report generatio,data science,1,2,alice johnson,web portal,software,progress
+revamp login ui,frontend,3,1,alice johnson,backendapi,devops,done
+data inconsistency log,data science,2,5,krishna,devopstooling,ops,review
+api return err,backend,3,1,alice johnson,backendapi,software,done
+revamp login ui,frontend,1,4,jatin raj,backendapi,mlmodel,progress
+create jenkins pipeline,devops,2,4,krishna,infrasupport,software,done
+data inconsistency log,data science,1,4,reema desai,devopstooling,software,done
+data inconsistency log,data science,2,2,shraddha,backendapi,software,progress
+add forgot password,backend,3,4,nikhil singh,mobileapp,software,review
+login button working,frontend,4,5,brian kim,mobileapp,ops,review
+add forgot password,backend,1,2,alice johnson,aiengine,software,progress
+implement task dashboard,backend,1,4,pooja agarwal,mobileapp,software,progress
+api return err,backend,2,4,brian kim,web portal,research,progress
+add forgot password,backend,4,1,brian kim,infrasupport,software,done
+api return err,backend,2,1,jatin raj,web portal,devops,progress
+data inconsistency log,data science,4,4,nikhil singh,backendapi,software,done
+implement task dashboard,backend,3,4,pooja agarwal,web portal,software,done
+add dark mode feature,frontend,4,4,alice johnson,web portal,software,progress
+automate report generatio,data science,2,2,jatin raj,mobileapp,devops,review
+design splash screen,frontend,2,2,alice johnson,aiengine,software,progress
+create jenkins pipeline,devops,1,4,nikhil singh,infrasupport,software,review
+add dark mode feature,frontend,1,1,krishna,mobileapp,software,progress
+add forgot password,backend,1,1,jatin raj,aiengine,ops,review
+implement task dashboard,data science,1,1,brian kim,web portal,research,done
+automate report generatio,data science,1,2,alice johnson,backendapi,research,review
+design splash screen,frontend,1,5,brian kim,mobileapp,software,review
+revamp login ui,frontend,1,5,pooja agarwal,backendapi,software,progress
+server cpu usage spike,devops,4,5,alice johnson,web portal,devops,progress
+network latency issue,devops,1,5,alice johnson,web portal,research,done
+create jenkins pipeline,devops,2,5,alice johnson,infrasupport,mlmodel,progress
+add task reminder feature,backend,4,4,brian kim,web portal,software,progress
+network latency issue,devops,3,2,reema desai,mobileapp,software,progress
+server cpu usage spike,devops,2,1,pooja agarwal,web portal,software,review
+add dark mode feature,frontend,1,2,krishna,backendapi,software,review
+automate report generatio,data science,4,4,brian kim,mobileapp,software,progress
+create jenkins pipeline,devops,1,1,jatin raj,web portal,software,review
+design splash screen,frontend,1,5,nikhil singh,web portal,ops,progress
+server cpu usage spike,devops,3,2,jatin raj,mobileapp,ops,done
+network latency issue,devops,4,5,brian kim,backendapi,mlmodel,done
+login button working,frontend,1,1,alice johnson,web portal,software,done
+design splash screen,frontend,1,5,brian kim,backendapi,mlmodel,review
+data inconsistency log,data science,4,5,krishna,mobileapp,ops,done
+automate report generatio,data science,4,1,jatin raj,aiengine,research,progress
+automate report generatio,data science,2,5,brian kim,aiengine,mlmodel,review
+update privacy policy page,frontend,1,5,reema desai,devopstooling,research,review
+add forgot password,backend,4,5,alice johnson,mobileapp,software,done
+server cpu usage spike,devops,2,4,jatin raj,infrasupport,ops,review
+add forgot password,backend,2,1,pretty,aiengine,research,progress
+design splash screen,frontend,3,4,nikhil singh,web portal,software,progress
+create jenkins pipeline,devops,2,4,brian kim,mobileapp,devops,progress
+update privacy policy page,frontend,2,5,brian kim,mobileapp,software,progress
+login button working,frontend,1,5,pretty,web portal,research,review
+network latency issue,devops,2,5,pooja agarwal,aiengine,software,progress
+automate report generatio,data science,4,5,jatin raj,backendapi,software,progress
+revamp login ui,frontend,2,5,krishna,web portal,software,progress
+research ml model,ai,4,1,nikhil singh,aiengine,software,done
+network latency issue,devops,2,4,jatin raj,devopstooling,mlmodel,review
+api return err,backend,2,2,jatin raj,web portal,ops,review
+network latency issue,devops,2,1,alice johnson,web portal,software,progress
+login button working,frontend,4,4,reema desai,web portal,software,progress
+network latency issue,devops,3,4,alice johnson,mobileapp,software,review
+network latency issue,devops,1,1,alice johnson,web portal,software,done
+research ml model,ai,1,4,reema desai,aiengine,ops,review
+add task reminder feature,devops,1,5,pooja agarwal,mobileapp,devops,done
+data inconsistency log,data science,3,5,nikhil singh,web portal,ops,progress
+research ml model,ai,2,2,nikhil singh,infrasupport,mlmodel,progress
+create jenkins pipeline,devops,3,1,pretty,aiengine,software,review
+implement task dashboard,backend,4,2,alice johnson,backendapi,software,review
+revamp login ui,frontend,1,5,brian kim,backendapi,devops,review
+design splash screen,frontend,3,4,reema desai,web portal,mlmodel,progress
+login button working,frontend,2,2,pooja agarwal,mobileapp,software,review
+login button working,frontend,2,5,brian kim,web portal,mlmodel,done
+network latency issue,devops,1,5,reema desai,web portal,research,done
+implement task dashboard,devops,4,5,brian kim,web portal,devops,progress
+implement task dashboard,backend,1,2,nikhil singh,devopstooling,software,progress
+create jenkins pipeline,devops,3,5,alice johnson,backendapi,research,review
+add dark mode feature,frontend,1,4,pretty,aiengine,devops,done
+design splash screen,frontend,4,5,pretty,aiengine,software,review
+implement task dashboard,data science,1,2,alice johnson,mobileapp,research,progress
+server cpu usage spike,devops,4,5,reema desai,web portal,mlmodel,done
+update privacy policy page,frontend,3,1,pooja agarwal,mobileapp,software,done
+network latency issue,devops,1,2,jatin raj,mobileapp,ops,review
+add dark mode feature,frontend,4,5,nikhil singh,mobileapp,software,progress
+revamp login ui,frontend,3,1,pretty,web portal,software,progress
+automate report generatio,data science,3,2,brian kim,backendapi,software,progress
+network latency issue,devops,1,1,pretty,backendapi,ops,review
+implement task dashboard,ai,2,4,pretty,mobileapp,mlmodel,progress
+add forgot password,backend,4,2,brian kim,infrasupport,ops,progress
+add dark mode feature,frontend,4,2,pretty,devopstooling,research,done
+create jenkins pipeline,devops,2,1,pooja agarwal,aiengine,mlmodel,done
+create jenkins pipeline,devops,4,1,alice johnson,devopstooling,software,review
+automate report generatio,data science,1,1,alice johnson,backendapi,software,done
+add task reminder feature,ai,2,4,alice johnson,web portal,mlmodel,review
+login button working,frontend,3,4,alice johnson,mobileapp,ops,review
+data inconsistency log,data science,3,5,alice johnson,backendapi,research,progress
+data inconsistency log,data science,1,2,alice johnson,aiengine,software,review
+create jenkins pipeline,devops,3,2,brian kim,devopstooling,software,review
+create jenkins pipeline,devops,1,1,brian kim,devopstooling,devops,progress
+automate report generatio,data science,3,5,shraddha,web portal,mlmodel,review
+login button working,frontend,4,1,brian kim,aiengine,software,review
+api return err,backend,4,5,alice johnson,web portal,research,done
+server cpu usage spike,devops,1,5,alice johnson,mobileapp,software,done
+update privacy policy page,frontend,4,4,shraddha,aiengine,software,review
+implement task dashboard,backend,4,2,pooja agarwal,web portal,software,progress
+implement task dashboard,backend,2,1,alice johnson,devopstooling,software,review
+api return err,backend,4,1,brian kim,web portal,software,done
+revamp login ui,frontend,4,2,alice johnson,backendapi,ops,progress
+research ml model,ai,1,5,jatin raj,devopstooling,software,review
+implement task dashboard,backend,2,2,jatin raj,web portal,software,review
+network latency issue,devops,1,1,pooja agarwal,infrasupport,ops,done
+api return err,backend,1,5,reema desai,mobileapp,software,review
+network latency issue,devops,3,5,pooja agarwal,infrasupport,mlmodel,progress
+research ml model,ai,1,5,pretty,aiengine,software,done
+add task reminder feature,devops,2,5,alice johnson,web portal,devops,done
+revamp login ui,frontend,2,4,pretty,web portal,software,review
+revamp login ui,frontend,4,1,pretty,web portal,ops,review
+update privacy policy page,frontend,1,4,alice johnson,web portal,ops,progress
+network latency issue,devops,3,5,brian kim,mobileapp,software,progress
+login button working,frontend,3,1,alice johnson,mobileapp,devops,review
+network latency issue,devops,1,1,brian kim,mobileapp,mlmodel,unknown
+server cpu usage spike,devops,1,1,reema desai,mobileapp,ops,unknown
+automate report generatio,data science,4,4,jatin raj,web portal,software,unknown
+automate report generatio,data science,1,1,brian kim,web portal,mlmodel,unknown
+update privacy policy page,frontend,3,4,krishna,web portal,research,progress
+automate report generatio,data science,1,2,jatin raj,mobileapp,software,unknown
+network latency issue,devops,4,2,alice johnson,backendapi,research,unknown
+network latency issue,devops,2,1,alice johnson,web portal,software,progress
+api return err,backend,4,1,nikhil singh,devopstooling,mlmodel,done
+data inconsistency log,data science,1,4,jatin raj,web portal,research,done
+implement task dashboard,backend,2,5,jatin raj,web portal,software,unknown
+design splash screen,frontend,2,1,jatin raj,devopstooling,software,done
+implement task dashboard,backend,2,1,jatin raj,backendapi,software,done
+add task reminder feature,backend,1,2,brian kim,mobileapp,software,unknown
+network latency issue,devops,4,4,krishna,mobileapp,devops,done
+add forgot password,backend,1,1,brian kim,web portal,software,progress
+server cpu usage spike,devops,2,5,krishna,infrasupport,software,progress
+server cpu usage spike,devops,2,1,pooja agarwal,backendapi,software,progress
+update privacy policy page,frontend,1,4,krishna,infrasupport,software,unknown
+add forgot password,backend,2,1,alice johnson,aiengine,mlmodel,unknown
+automate report generatio,data science,1,2,jatin raj,backendapi,software,unknown
+automate report generatio,data science,1,5,nikhil singh,devopstooling,ops,unknown
+revamp login ui,frontend,2,1,nikhil singh,backendapi,mlmodel,review
+add forgot password,backend,2,5,reema desai,mobileapp,software,done
+create jenkins pipeline,devops,3,1,reema desai,web portal,software,progress
+create jenkins pipeline,devops,4,4,jatin raj,web portal,ops,review
+update privacy policy page,frontend,4,5,alice johnson,devopstooling,devops,done
+api return err,backend,4,4,pooja agarwal,web portal,software,progress
+network latency issue,devops,3,2,pooja agarwal,infrasupport,mlmodel,review
+research ml model,ai,1,5,pretty,backendapi,research,progress
+automate report generatio,data science,2,5,pooja agarwal,web portal,software,unknown
+login button working,frontend,2,5,shraddha,web portal,research,progress
+server cpu usage spike,devops,3,1,alice johnson,infrasupport,mlmodel,progress
+design splash screen,frontend,2,1,reema desai,web portal,devops,unknown
+design splash screen,frontend,3,5,brian kim,devopstooling,research,unknown
+research ml model,ai,2,2,jatin raj,devopstooling,research,unknown
+api return err,backend,3,1,shraddha,web portal,mlmodel,unknown
+network latency issue,devops,3,5,alice johnson,aiengine,software,done
+update privacy policy page,frontend,3,4,pretty,devopstooling,software,progress
+network latency issue,devops,4,2,alice johnson,aiengine,software,done
+design splash screen,frontend,4,1,jatin raj,infrasupport,mlmodel,review
+add dark mode feature,frontend,1,2,shraddha,devopstooling,ops,done
+server cpu usage spike,devops,2,2,krishna,web portal,software,done
+add task reminder feature,devops,4,1,nikhil singh,backendapi,devops,unknown
+update privacy policy page,frontend,2,2,shraddha,web portal,software,unknown
+api return err,backend,3,5,jatin raj,backendapi,devops,progress
+login button working,frontend,4,2,krishna,backendapi,software,unknown
+add forgot password,backend,4,1,jatin raj,infrasupport,software,progress
+add dark mode feature,frontend,1,5,krishna,devopstooling,research,done
+create jenkins pipeline,devops,1,4,alice johnson,web portal,mlmodel,unknown
+add dark mode feature,frontend,2,5,brian kim,devopstooling,software,unknown
+add task reminder feature,backend,3,5,pretty,aiengine,software,unknown
+network latency issue,devops,3,1,alice johnson,infrasupport,software,unknown
+api return err,backend,2,2,alice johnson,aiengine,software,progress
+revamp login ui,frontend,1,1,nikhil singh,infrasupport,research,review
+revamp login ui,frontend,2,5,jatin raj,web portal,software,progress
+design splash screen,frontend,3,2,jatin raj,web portal,research,progress
+automate report generatio,data science,1,5,krishna,devopstooling,software,unknown
+research ml model,ai,1,4,nikhil singh,web portal,devops,unknown
+create jenkins pipeline,devops,1,1,pooja agarwal,web portal,software,progress
+research ml model,ai,4,5,jatin raj,devopstooling,devops,unknown
+create jenkins pipeline,devops,1,1,alice johnson,infrasupport,software,review
+automate report generatio,data science,2,1,alice johnson,web portal,mlmodel,review
+update privacy policy page,frontend,1,2,alice johnson,devopstooling,mlmodel,unknown
+add forgot password,backend,2,4,shraddha,aiengine,software,unknown
+implement task dashboard,backend,4,2,reema desai,mobileapp,software,review
+automate report generatio,data science,4,4,reema desai,infrasupport,software,review
+update privacy policy page,frontend,4,5,nikhil singh,aiengine,software,unknown
+add task reminder feature,ai,1,5,shraddha,mobileapp,mlmodel,done
+design splash screen,frontend,4,1,shraddha,web portal,mlmodel,review
+add dark mode feature,frontend,2,5,shraddha,mobileapp,mlmodel,unknown
+design splash screen,frontend,2,4,krishna,mobileapp,software,done
+add task reminder feature,backend,3,2,pretty,aiengine,ops,unknown
+network latency issue,devops,2,5,nikhil singh,web portal,ops,done
+research ml model,ai,4,2,nikhil singh,aiengine,software,done
+update privacy policy page,frontend,4,5,jatin raj,mobileapp,mlmodel,unknown
+add forgot password,backend,2,5,nikhil singh,web portal,research,review
+add dark mode feature,frontend,1,5,krishna,devopstooling,software,progress
+create jenkins pipeline,devops,2,4,krishna,aiengine,software,done
+revamp login ui,frontend,4,2,pooja agarwal,backendapi,software,review
+update privacy policy page,frontend,1,5,shraddha,web portal,ops,progress
+update privacy policy page,frontend,4,2,alice johnson,web portal,software,unknown
+add forgot password,backend,2,5,pretty,devopstooling,software,progress
+create jenkins pipeline,devops,2,5,brian kim,mobileapp,devops,unknown
+server cpu usage spike,devops,3,5,pooja agarwal,devopstooling,research,review
+design splash screen,frontend,1,2,jatin raj,web portal,software,review
+implement task dashboard,backend,3,2,alice johnson,backendapi,software,unknown
+automate report generatio,data science,1,4,brian kim,web portal,ops,progress
+add task reminder feature,ai,3,5,nikhil singh,web portal,mlmodel,done
+research ml model,ai,1,5,pretty,devopstooling,software,unknown
+api return err,backend,1,2,pooja agarwal,mobileapp,software,unknown
+update privacy policy page,frontend,4,2,alice johnson,web portal,research,progress
+automate report generatio,data science,1,1,alice johnson,backendapi,mlmodel,unknown
+add dark mode feature,frontend,1,4,alice johnson,mobileapp,devops,progress
+server cpu usage spike,devops,3,2,brian kim,mobileapp,software,unknown
+login button working,frontend,1,5,alice johnson,backendapi,ops,review
+add forgot password,backend,4,1,alice johnson,mobileapp,software,review
+automate report generatio,data science,1,5,brian kim,infrasupport,software,unknown
+data inconsistency log,data science,1,4,nikhil singh,aiengine,software,unknown
+login button working,frontend,3,4,jatin raj,mobileapp,software,done
+implement task dashboard,ai,2,5,pooja agarwal,infrasupport,mlmodel,unknown
+add dark mode feature,frontend,3,2,brian kim,infrasupport,ops,unknown
+design splash screen,frontend,2,4,brian kim,infrasupport,software,unknown
+implement task dashboard,ai,1,5,alice johnson,web portal,mlmodel,unknown
+research ml model,ai,2,2,alice johnson,devopstooling,ops,unknown
+automate report generatio,data science,2,1,alice johnson,backendapi,software,done
+design splash screen,frontend,4,2,alice johnson,backendapi,ops,unknown
+network latency issue,devops,3,5,brian kim,mobileapp,research,review
+update privacy policy page,frontend,4,1,jatin raj,devopstooling,ops,progress
+create jenkins pipeline,devops,2,5,pretty,web portal,software,done
+update privacy policy page,frontend,1,4,reema desai,aiengine,software,unknown
+add dark mode feature,frontend,4,4,krishna,infrasupport,software,unknown
+automate report generatio,data science,4,5,brian kim,backendapi,software,unknown
+implement task dashboard,backend,2,4,jatin raj,backendapi,software,unknown
+implement task dashboard,backend,1,1,nikhil singh,infrasupport,software,review
+research ml model,ai,3,4,jatin raj,web portal,software,done
+revamp login ui,frontend,3,4,alice johnson,infrasupport,mlmodel,unknown
+add dark mode feature,frontend,2,5,pretty,web portal,software,review
+add task reminder feature,backend,3,5,brian kim,web portal,software,progress
+create jenkins pipeline,devops,2,2,brian kim,mobileapp,mlmodel,done
+api return err,backend,1,4,pooja agarwal,web portal,software,unknown
+server cpu usage spike,devops,2,4,alice johnson,web portal,software,done
+add task reminder feature,backend,2,5,pooja agarwal,mobileapp,software,progress
+api return err,backend,1,4,krishna,devopstooling,research,unknown
+server cpu usage spike,devops,1,5,jatin raj,devopstooling,software,unknown
+add dark mode feature,frontend,3,5,alice johnson,mobileapp,devops,done
+add task reminder feature,backend,1,5,nikhil singh,web portal,ops,unknown
+automate report generatio,data science,2,2,brian kim,mobileapp,research,unknown
+design splash screen,frontend,2,2,brian kim,mobileapp,software,unknown
+api return err,backend,3,5,nikhil singh,backendapi,software,review
+add task reminder feature,backend,1,5,alice johnson,infrasupport,software,unknown
+data inconsistency log,data science,2,4,alice johnson,infrasupport,research,unknown
+add dark mode feature,frontend,1,1,pooja agarwal,infrasupport,mlmodel,done
+login button working,frontend,1,4,reema desai,infrasupport,software,unknown
+automate report generatio,data science,4,1,brian kim,backendapi,software,unknown
+update privacy policy page,frontend,1,5,alice johnson,mobileapp,software,done
+add forgot password,backend,4,1,brian kim,infrasupport,software,progress
+login button working,frontend,4,4,nikhil singh,mobileapp,software,done
+add forgot password,backend,4,2,krishna,mobileapp,devops,done
+update privacy policy page,frontend,3,5,alice johnson,web portal,research,progress
+add forgot password,backend,2,4,nikhil singh,infrasupport,software,unknown
+update privacy policy page,frontend,3,4,alice johnson,devopstooling,devops,unknown
+data inconsistency log,data science,2,5,krishna,mobileapp,software,progress
+add dark mode feature,frontend,4,5,alice johnson,mobileapp,mlmodel,progress
+update privacy policy page,frontend,3,4,brian kim,infrasupport,mlmodel,unknown
+automate report generatio,data science,4,4,krishna,mobileapp,software,done
+data inconsistency log,data science,2,2,alice johnson,mobileapp,research,unknown
+implement task dashboard,backend,1,2,nikhil singh,aiengine,software,unknown
+design splash screen,frontend,1,5,jatin raj,web portal,software,review
+update privacy policy page,frontend,2,1,brian kim,web portal,software,progress
+network latency issue,devops,3,4,brian kim,web portal,software,review
+automate report generatio,data science,1,2,reema desai,aiengine,ops,unknown
+automate report generatio,data science,1,1,pooja agarwal,mobileapp,mlmodel,done
+research ml model,ai,2,4,reema desai,aiengine,research,unknown
+research ml model,ai,3,2,brian kim,web portal,software,unknown
+revamp login ui,frontend,2,5,nikhil singh,devopstooling,software,unknown
+data inconsistency log,data science,4,2,reema desai,backendapi,mlmodel,progress
+server cpu usage spike,devops,3,5,jatin raj,aiengine,mlmodel,done
+add dark mode feature,frontend,1,4,alice johnson,mobileapp,devops,progress
+add task reminder feature,devops,1,5,alice johnson,backendapi,devops,unknown
+create jenkins pipeline,devops,1,2,pooja agarwal,web portal,software,progress
+design splash screen,frontend,1,5,alice johnson,devopstooling,software,unknown
+create jenkins pipeline,devops,2,2,pretty,aiengine,software,done
+add dark mode feature,frontend,3,5,jatin raj,infrasupport,ops,progress
+api return err,backend,3,4,nikhil singh,backendapi,software,done
+add forgot password,backend,2,4,reema desai,backendapi,software,progress
+research ml model,ai,4,2,nikhil singh,devopstooling,software,unknown
+server cpu usage spike,devops,3,1,alice johnson,web portal,software,unknown
+add task reminder feature,backend,3,1,alice johnson,infrasupport,ops,unknown
+add forgot password,backend,1,4,nikhil singh,mobileapp,software,unknown
+automate report generatio,data science,2,1,jatin raj,aiengine,ops,unknown
+revamp login ui,frontend,4,5,reema desai,web portal,software,unknown
+data inconsistency log,data science,3,4,jatin raj,aiengine,software,review
+server cpu usage spike,devops,4,5,reema desai,devopstooling,software,done
+implement task dashboard,backend,4,5,krishna,web portal,software,unknown
+add task reminder feature,backend,2,2,pretty,web portal,software,done
+login button working,frontend,1,2,krishna,web portal,software,unknown
+add task reminder feature,devops,2,5,alice johnson,backendapi,devops,done
+data inconsistency log,data science,3,4,alice johnson,web portal,research,unknown
+login button working,frontend,1,2,pooja agarwal,backendapi,software,unknown
+automate report generatio,data science,1,4,brian kim,mobileapp,software,unknown
+revamp login ui,frontend,4,4,brian kim,aiengine,software,progress
+api return err,backend,4,5,reema desai,infrasupport,ops,review
+revamp login ui,frontend,2,2,alice johnson,mobileapp,ops,done
+add dark mode feature,frontend,3,4,alice johnson,backendapi,software,review
+login button working,frontend,4,4,brian kim,mobileapp,software,unknown
+network latency issue,devops,2,5,pooja agarwal,web portal,software,unknown
+implement task dashboard,backend,3,2,alice johnson,web portal,software,done
+add forgot password,backend,1,4,reema desai,web portal,software,unknown
+api return err,backend,2,2,alice johnson,mobileapp,software,unknown
+login button working,frontend,2,5,brian kim,mobileapp,software,review
+automate report generatio,data science,2,5,pooja agarwal,devopstooling,devops,unknown
+revamp login ui,frontend,1,2,pooja agarwal,web portal,devops,unknown
+add task reminder feature,devops,2,5,pooja agarwal,mobileapp,devops,progress
+design splash screen,frontend,4,4,brian kim,backendapi,software,unknown
+data inconsistency log,data science,3,2,alice johnson,mobileapp,software,progress
+network latency issue,devops,3,4,brian kim,mobileapp,software,unknown
+create jenkins pipeline,devops,3,4,brian kim,infrasupport,software,unknown
+create jenkins pipeline,devops,4,5,jatin raj,backendapi,ops,unknown
+implement task dashboard,backend,3,4,alice johnson,aiengine,ops,unknown
+add forgot password,backend,4,4,reema desai,aiengine,mlmodel,progress
+add forgot password,backend,3,2,shraddha,infrasupport,software,unknown
+add dark mode feature,frontend,3,2,brian kim,infrasupport,mlmodel,unknown
+add forgot password,backend,4,1,pooja agarwal,devopstooling,mlmodel,progress
+update privacy policy page,frontend,3,4,reema desai,backendapi,ops,unknown
+server cpu usage spike,devops,1,5,krishna,aiengine,software,done
+design splash screen,frontend,4,2,reema desai,aiengine,software,unknown
+add forgot password,backend,2,5,alice johnson,web portal,mlmodel,unknown
+implement task dashboard,backend,4,5,alice johnson,aiengine,software,progress
+update privacy policy page,frontend,1,5,nikhil singh,web portal,software,unknown
+update privacy policy page,frontend,4,4,pooja agarwal,devopstooling,software,done
+design splash screen,frontend,3,1,brian kim,aiengine,software,progress
+data inconsistency log,data science,2,2,alice johnson,web portal,software,unknown
+add dark mode feature,frontend,3,2,reema desai,backendapi,software,done
+network latency issue,devops,2,2,krishna,devopstooling,mlmodel,unknown
+server cpu usage spike,devops,2,5,reema desai,mobileapp,research,progress
+network latency issue,devops,1,1,alice johnson,backendapi,software,progress
+add forgot password,backend,4,1,alice johnson,infrasupport,software,unknown
+network latency issue,devops,3,1,alice johnson,mobileapp,research,done
+create jenkins pipeline,devops,2,5,shraddha,backendapi,mlmodel,progress
+network latency issue,devops,4,4,alice johnson,aiengine,software,review
+add task reminder feature,backend,4,4,jatin raj,devopstooling,software,unknown
+revamp login ui,frontend,3,5,alice johnson,devopstooling,devops,unknown
+update privacy policy page,frontend,2,5,reema desai,devopstooling,software,done
+network latency issue,devops,3,2,brian kim,backendapi,software,unknown
+create jenkins pipeline,devops,2,4,shraddha,mobileapp,devops,progress
+research ml model,ai,2,2,alice johnson,infrasupport,ops,unknown
+api return err,backend,4,5,reema desai,backendapi,research,done
+design splash screen,frontend,4,4,nikhil singh,mobileapp,software,progress
+design splash screen,frontend,3,4,alice johnson,web portal,ops,unknown
+research ml model,ai,1,1,pooja agarwal,web portal,software,unknown
+add forgot password,backend,4,5,jatin raj,mobileapp,software,unknown
+add forgot password,backend,4,5,alice johnson,backendapi,research,unknown
+data inconsistency log,data science,1,2,pooja agarwal,backendapi,ops,progress
+server cpu usage spike,devops,2,4,nikhil singh,web portal,software,progress
+update privacy policy page,frontend,4,2,pretty,web portal,software,done
+revamp login ui,frontend,1,5,shraddha,backendapi,software,progress
+add forgot password,backend,2,2,alice johnson,mobileapp,software,unknown
+revamp login ui,frontend,3,1,brian kim,devopstooling,research,review
+design splash screen,frontend,2,5,reema desai,web portal,mlmodel,progress
+create jenkins pipeline,devops,3,1,alice johnson,mobileapp,mlmodel,done
+research ml model,ai,2,4,pretty,web portal,ops,unknown
+api return err,backend,3,5,alice johnson,web portal,software,unknown
+add task reminder feature,backend,4,4,pretty,web portal,software,progress
+add forgot password,backend,1,2,pretty,web portal,ops,progress
+research ml model,ai,1,5,pooja agarwal,backendapi,ops,progress
+implement task dashboard,backend,4,5,brian kim,infrasupport,software,unknown
+server cpu usage spike,devops,1,1,nikhil singh,backendapi,mlmodel,review
+network latency issue,devops,4,1,alice johnson,web portal,devops,unknown
+research ml model,ai,1,4,jatin raj,backendapi,devops,unknown
+create jenkins pipeline,devops,1,1,brian kim,mobileapp,software,unknown
+network latency issue,devops,4,1,reema desai,backendapi,ops,progress
+design splash screen,frontend,3,2,alice johnson,infrasupport,software,done
+add task reminder feature,data science,1,2,pooja agarwal,devopstooling,research,unknown
+login button working,frontend,4,1,reema desai,mobileapp,research,progress
+api return err,backend,4,1,alice johnson,web portal,software,unknown
+research ml model,ai,4,5,pooja agarwal,web portal,software,unknown
+login button working,frontend,3,1,reema desai,backendapi,software,progress
+update privacy policy page,frontend,3,1,shraddha,web portal,research,done
+login button working,frontend,1,5,pooja agarwal,web portal,ops,unknown
+data inconsistency log,data science,3,5,brian kim,infrasupport,software,progress
+create jenkins pipeline,devops,4,1,shraddha,aiengine,software,progress
+add task reminder feature,data science,4,1,pooja agarwal,web portal,research,done
+api return err,backend,2,5,reema desai,mobileapp,software,unknown
+revamp login ui,frontend,3,1,pretty,backendapi,devops,unknown
+automate report generatio,data science,4,1,nikhil singh,backendapi,mlmodel,progress
+data inconsistency log,data science,3,5,jatin raj,devopstooling,software,unknown
+data inconsistency log,data science,3,1,reema desai,backendapi,software,progress
+network latency issue,devops,3,2,reema desai,aiengine,software,done
+research ml model,ai,2,2,jatin raj,mobileapp,software,done
+add task reminder feature,ai,4,2,reema desai,devopstooling,mlmodel,progress
+research ml model,ai,1,2,alice johnson,web portal,ops,unknown
+login button working,frontend,2,2,alice johnson,mobileapp,software,done
+network latency issue,devops,2,5,brian kim,aiengine,software,unknown
+design splash screen,frontend,3,5,reema desai,backendapi,software,progress
+network latency issue,devops,4,4,reema desai,mobileapp,research,review
+revamp login ui,frontend,4,4,pretty,backendapi,software,unknown
+data inconsistency log,data science,3,1,krishna,infrasupport,ops,unknown
+research ml model,ai,2,2,pooja agarwal,backendapi,software,progress
+server cpu usage spike,devops,3,2,reema desai,devopstooling,mlmodel,done
+network latency issue,devops,4,2,nikhil singh,mobileapp,mlmodel,unknown
+server cpu usage spike,devops,1,5,alice johnson,web portal,software,progress
+data inconsistency log,data science,3,2,alice johnson,infrasupport,software,done
+design splash screen,frontend,2,2,krishna,web portal,software,done
+automate report generatio,data science,4,4,pooja agarwal,web portal,devops,review
+research ml model,ai,1,2,pretty,web portal,software,unknown
+revamp login ui,frontend,1,1,brian kim,infrasupport,ops,unknown
+automate report generatio,data science,2,1,brian kim,backendapi,research,done
+research ml model,ai,3,2,pooja agarwal,web portal,software,unknown
+login button working,frontend,3,4,shraddha,web portal,ops,review
+update privacy policy page,frontend,3,4,jatin raj,web portal,software,unknown
+research ml model,ai,4,5,jatin raj,web portal,software,progress
+automate report generatio,data science,1,1,pretty,infrasupport,software,review
+network latency issue,devops,2,1,jatin raj,aiengine,ops,done
+network latency issue,devops,4,4,nikhil singh,infrasupport,software,unknown
+add forgot password,backend,1,1,pooja agarwal,web portal,mlmodel,unknown
+automate report generatio,data science,2,4,reema desai,infrasupport,software,review
+server cpu usage spike,devops,4,2,alice johnson,backendapi,software,review
+add task reminder feature,backend,4,4,pooja agarwal,mobileapp,software,unknown
+update privacy policy page,frontend,3,1,reema desai,devopstooling,devops,done
+automate report generatio,data science,2,5,jatin raj,web portal,software,unknown
+add forgot password,backend,1,4,shraddha,mobileapp,devops,unknown
+add task reminder feature,backend,1,1,pooja agarwal,infrasupport,software,progress
+add dark mode feature,frontend,4,5,pretty,aiengine,software,progress
+update privacy policy page,frontend,4,1,jatin raj,devopstooling,mlmodel,unknown
+update privacy policy page,frontend,2,2,alice johnson,mobileapp,software,unknown
+update privacy policy page,frontend,2,5,reema desai,web portal,software,done
+add task reminder feature,backend,4,4,alice johnson,devopstooling,ops,unknown
+server cpu usage spike,devops,2,4,jatin raj,aiengine,software,done
+login button working,frontend,4,4,nikhil singh,aiengine,software,progress
+update privacy policy page,frontend,2,5,shraddha,web portal,software,unknown
+network latency issue,devops,1,4,pooja agarwal,devopstooling,devops,unknown
+update privacy policy page,frontend,4,2,shraddha,web portal,mlmodel,unknown
+add task reminder feature,backend,1,5,alice johnson,web portal,software,done
+api return err,backend,3,1,pooja agarwal,web portal,research,progress
+server cpu usage spike,devops,3,4,pooja agarwal,mobileapp,ops,done
+api return err,backend,2,4,reema desai,aiengine,software,review
+login button working,frontend,3,4,jatin raj,backendapi,mlmodel,done
+api return err,backend,2,2,alice johnson,web portal,software,progress
+automate report generatio,data science,3,2,pretty,aiengine,software,unknown
+update privacy policy page,frontend,2,1,alice johnson,infrasupport,mlmodel,progress
+data inconsistency log,data science,3,1,reema desai,mobileapp,ops,unknown
+update privacy policy page,frontend,1,4,brian kim,mobileapp,software,unknown
+automate report generatio,data science,3,4,pooja agarwal,mobileapp,devops,done
+create jenkins pipeline,devops,2,2,pooja agarwal,mobileapp,research,unknown
+research ml model,ai,1,4,brian kim,devopstooling,devops,review
+revamp login ui,frontend,4,1,nikhil singh,mobileapp,software,unknown
+create jenkins pipeline,devops,1,1,jatin raj,web portal,mlmodel,unknown
+create jenkins pipeline,devops,2,1,krishna,web portal,software,progress
+add task reminder feature,data science,2,5,alice johnson,aiengine,research,unknown
+create jenkins pipeline,devops,1,4,brian kim,backendapi,software,review
+automate report generatio,data science,1,2,alice johnson,backendapi,software,done
+server cpu usage spike,devops,3,1,shraddha,mobileapp,software,review
+network latency issue,devops,1,4,brian kim,backendapi,ops,progress
+api return err,backend,4,5,brian kim,web portal,software,unknown
+network latency issue,devops,3,1,brian kim,web portal,research,unknown
+data inconsistency log,data science,3,5,brian kim,backendapi,devops,unknown
+api return err,backend,1,1,krishna,web portal,software,progress
+update privacy policy page,frontend,1,2,alice johnson,aiengine,software,unknown
+login button working,frontend,3,4,brian kim,infrasupport,devops,unknown
+network latency issue,devops,2,5,jatin raj,web portal,software,done
+update privacy policy page,frontend,4,4,jatin raj,backendapi,software,unknown
+implement task dashboard,data science,2,5,pooja agarwal,infrasupport,research,done
+network latency issue,devops,2,2,pooja agarwal,web portal,software,done
+add dark mode feature,frontend,1,2,brian kim,backendapi,devops,progress
+login button working,frontend,3,5,brian kim,infrasupport,software,progress
+automate report generatio,data science,2,1,pretty,aiengine,software,progress
+network latency issue,devops,3,2,alice johnson,mobileapp,software,review
+revamp login ui,frontend,3,2,brian kim,web portal,devops,progress
+create jenkins pipeline,devops,1,1,pooja agarwal,devopstooling,software,progress
+implement task dashboard,backend,1,1,pooja agarwal,aiengine,software,progress
+api return err,backend,4,2,jatin raj,infrasupport,software,unknown
+automate report generatio,data science,4,4,pooja agarwal,infrasupport,software,done
+design splash screen,frontend,1,1,alice johnson,infrasupport,software,progress
+login button working,frontend,1,4,shraddha,devopstooling,software,unknown
+revamp login ui,frontend,1,5,pretty,backendapi,software,unknown
+data inconsistency log,data science,2,4,shraddha,mobileapp,software,done
+automate report generatio,data science,1,4,brian kim,aiengine,research,unknown
+add dark mode feature,frontend,2,1,alice johnson,mobileapp,software,unknown
+network latency issue,devops,1,1,reema desai,backendapi,software,unknown
+update privacy policy page,frontend,4,4,pooja agarwal,infrasupport,software,progress
+automate report generatio,data science,2,2,jatin raj,infrasupport,research,unknown
+create jenkins pipeline,devops,3,5,krishna,infrasupport,mlmodel,progress
+automate report generatio,data science,3,2,reema desai,aiengine,research,progress
+create jenkins pipeline,devops,1,1,alice johnson,infrasupport,mlmodel,done
+network latency issue,devops,1,1,nikhil singh,mobileapp,devops,progress
+automate report generatio,data science,1,2,pooja agarwal,web portal,research,progress
+revamp login ui,frontend,2,2,nikhil singh,infrasupport,devops,progress
+network latency issue,devops,2,2,brian kim,infrasupport,software,unknown
+server cpu usage spike,devops,1,4,jatin raj,backendapi,ops,unknown
+revamp login ui,frontend,3,2,brian kim,mobileapp,research,unknown
+network latency issue,devops,1,2,pooja agarwal,mobileapp,software,progress
+add forgot password,backend,4,4,alice johnson,devopstooling,mlmodel,done
+api return err,backend,3,5,jatin raj,aiengine,research,progress
+implement task dashboard,data science,4,5,jatin raj,web portal,research,done
+api return err,backend,3,1,brian kim,aiengine,software,done
+api return err,backend,4,2,brian kim,infrasupport,software,progress
+add dark mode feature,frontend,4,2,pooja agarwal,web portal,software,unknown
+update privacy policy page,frontend,2,5,jatin raj,web portal,mlmodel,unknown
+add dark mode feature,frontend,2,2,jatin raj,aiengine,software,unknown
+research ml model,ai,1,2,nikhil singh,infrasupport,devops,progress
+design splash screen,frontend,2,2,alice johnson,aiengine,ops,unknown
+network latency issue,devops,2,5,alice johnson,devopstooling,mlmodel,progress
+network latency issue,devops,3,5,pretty,web portal,software,done
+design splash screen,frontend,1,4,nikhil singh,backendapi,devops,progress
+server cpu usage spike,devops,4,2,brian kim,infrasupport,research,unknown
+research ml model,ai,1,1,alice johnson,web portal,research,unknown
+network latency issue,devops,2,1,alice johnson,infrasupport,software,progress
+add task reminder feature,backend,2,1,jatin raj,mobileapp,software,done
+network latency issue,devops,2,5,pooja agarwal,web portal,software,unknown
+update privacy policy page,frontend,4,2,jatin raj,backendapi,ops,progress
+login button working,frontend,4,5,brian kim,web portal,mlmodel,progress
+automate report generatio,data science,2,1,jatin raj,aiengine,mlmodel,unknown
+update privacy policy page,frontend,3,1,alice johnson,web portal,devops,unknown
+server cpu usage spike,devops,2,1,pooja agarwal,mobileapp,software,unknown
+design splash screen,frontend,4,1,brian kim,devopstooling,ops,progress
+add task reminder feature,data science,4,2,jatin raj,mobileapp,research,progress
+login button working,frontend,4,1,pretty,mobileapp,devops,unknown
+add dark mode feature,frontend,3,2,pooja agarwal,web portal,mlmodel,progress
+create jenkins pipeline,devops,3,4,alice johnson,mobileapp,software,unknown
+automate report generatio,data science,1,5,alice johnson,mobileapp,ops,unknown
+login button working,frontend,1,1,jatin raj,web portal,software,progress
+create jenkins pipeline,devops,1,1,pooja agarwal,web portal,software,progress
+research ml model,ai,4,1,krishna,web portal,software,unknown
+research ml model,ai,4,2,alice johnson,devopstooling,ops,done
+automate report generatio,data science,1,4,nikhil singh,mobileapp,research,unknown
+implement task dashboard,backend,4,1,jatin raj,mobileapp,software,progress
+add forgot password,backend,4,5,alice johnson,mobileapp,software,done
+design splash screen,frontend,1,2,shraddha,devopstooling,software,unknown
+implement task dashboard,backend,1,1,alice johnson,aiengine,software,review
+implement task dashboard,backend,3,5,pooja agarwal,infrasupport,software,unknown
+add task reminder feature,backend,2,1,alice johnson,mobileapp,software,unknown
+update privacy policy page,frontend,3,1,nikhil singh,backendapi,research,progress
+network latency issue,devops,1,2,alice johnson,web portal,devops,review
+data inconsistency log,data science,4,1,alice johnson,mobileapp,software,progress
+add forgot password,backend,3,2,shraddha,backendapi,software,unknown
+network latency issue,devops,3,2,shraddha,devopstooling,software,progress
+add dark mode feature,frontend,2,1,brian kim,web portal,software,unknown
+network latency issue,devops,2,4,jatin raj,backendapi,research,done
+design splash screen,frontend,1,5,alice johnson,devopstooling,software,progress
+update privacy policy page,frontend,3,2,jatin raj,backendapi,software,review
+add forgot password,backend,3,2,pooja agarwal,mobileapp,software,progress
+login button working,frontend,2,4,brian kim,web portal,mlmodel,progress
+automate report generatio,data science,2,5,brian kim,web portal,software,unknown
+login button working,frontend,3,5,jatin raj,backendapi,mlmodel,unknown
+automate report generatio,data science,3,2,reema desai,devopstooling,ops,done
+data inconsistency log,data science,1,4,brian kim,aiengine,research,unknown
+network latency issue,devops,2,4,shraddha,aiengine,software,progress
+network latency issue,devops,4,2,jatin raj,devopstooling,ops,unknown
+automate report generatio,data science,2,1,alice johnson,backendapi,software,unknown
+research ml model,ai,2,1,brian kim,aiengine,research,done
+revamp login ui,frontend,3,2,pooja agarwal,devopstooling,ops,unknown
+automate report generatio,data science,3,1,nikhil singh,web portal,mlmodel,review
+revamp login ui,frontend,3,2,shraddha,mobileapp,software,review
+design splash screen,frontend,3,2,alice johnson,infrasupport,ops,progress
+server cpu usage spike,devops,4,1,reema desai,mobileapp,devops,progress
+create jenkins pipeline,devops,1,4,jatin raj,aiengine,software,unknown
+update privacy policy page,frontend,3,1,reema desai,aiengine,research,unknown
+implement task dashboard,data science,4,4,pooja agarwal,mobileapp,research,unknown
+add task reminder feature,backend,3,4,pooja agarwal,web portal,software,unknown
+login button working,frontend,4,2,nikhil singh,backendapi,software,progress
+revamp login ui,frontend,4,1,nikhil singh,devopstooling,software,unknown
+update privacy policy page,frontend,2,4,alice johnson,backendapi,software,progress
+automate report generatio,data science,3,5,shraddha,web portal,software,done
+add task reminder feature,data science,4,1,jatin raj,devopstooling,research,unknown
+server cpu usage spike,devops,2,4,reema desai,backendapi,research,done
+implement task dashboard,backend,1,2,jatin raj,mobileapp,software,progress
+add task reminder feature,backend,4,2,alice johnson,devopstooling,software,unknown
+create jenkins pipeline,devops,1,2,jatin raj,mobileapp,software,review
+update privacy policy page,frontend,2,5,pooja agarwal,aiengine,software,unknown
+data inconsistency log,data science,3,2,alice johnson,aiengine,software,unknown
+add dark mode feature,frontend,1,4,pretty,devopstooling,software,done
+automate report generatio,data science,3,5,nikhil singh,web portal,software,unknown
+create jenkins pipeline,devops,2,2,alice johnson,backendapi,software,progress
+login button working,frontend,3,5,pooja agarwal,web portal,devops,unknown
+sourcetree repository tab width automatically adjusted repository name bad short name,data science,3,4,alice johnson,web portal,research,progress
+stash dont show untracked file clicking,backend,1,5,pretty,backendapi,ops,unknown
+beyond compare starting,backend,3,2,pooja agarwal,aiengine,software,unknown
+displaying change hash hash doesnt work,backend,3,2,pooja agarwal,devopstooling,ops,progress
+displaying change hash hash doesnt work,backend,4,4,reema desai,aiengine,software,progress
+patch created sourcetree actionscreate patch wrong order,backend,3,4,alice johnson,mobileapp,software,unknown
+allow external diff rename change,ai,2,4,alice johnson,devopstooling,mlmodel,done
+submodule long path doesnt open,backend,2,5,brian kim,infrasupport,software,review
+wrong installation size reported control panel,data science,4,1,reema desai,web portal,devops,unknown
+start menu shortcut created sourcetree enterprise installation,data science,4,4,brian kim,backendapi,research,done
+desktop shortcut installer name weird,ai,3,4,pretty,backendapi,mlmodel,unknown
+make list tag usable eg descending sort,backend,3,4,alice johnson,mobileapp,software,done
+winexception access denied git command,backend,2,4,alice johnson,devopstooling,software,progress
+continuing git rebase dialog cant closed without showing full output,frontend,2,2,krishna,web portal,devops,unknown
+fatal error crash viewing remote repository,testing,1,2,pretty,devopstooling,ops,progress
+refusing allow oauth app create update workflow githubworkflowspushtomygetyml without workflow scope,ai,1,2,brian kim,backendapi,software,progress
+glucotru review,backend,2,4,reema desai,backendapi,software,unknown
+lack open option selected file,ai,2,4,jatin raj,web portal,mlmodel,progress
+file list display reverse alphabetical order,backend,1,5,alice johnson,web portal,software,unknown
+start failed,ai,4,1,reema desai,web portal,software,progress
+primal beast male enhancement official review,backend,3,5,alice johnson,aiengine,software,progress
+primal beast male enhancement get,backend,2,5,brian kim,mobileapp,software,unknown
+primal beast male enhancement,backend,4,2,nikhil singh,web portal,ops,done
+primal beast male enhancement legit scam,backend,3,2,brian kim,web portal,software,unknown
+primal beast male enhancement hoax scam,backend,3,2,nikhil singh,infrasupport,software,review
+zsda,ai,2,5,jatin raj,mobileapp,mlmodel,unknown
+lpl,backend,2,4,pretty,devopstooling,software,unknown
+primal beastmaleenhancement,backend,2,1,nikhil singh,devopstooling,software,done
+sdsgsdf,backend,4,2,krishna,web portal,software,progress
+need register every launch,backend,3,1,krishna,aiengine,ops,done
+allow git revert commits without committing result,ai,1,5,pooja agarwal,devopstooling,mlmodel,unknown
+im able start source tree pc,backend,3,5,jatin raj,web portal,software,progress
+authentication failed attempting fetch command,ai,3,2,alice johnson,web portal,mlmodel,done
+oauth token keep expiring,backend,3,5,brian kim,backendapi,software,progress
+mercurial column revisionchangeset number,devops,1,4,alice johnson,web portal,devops,review
+add option disable git lf lsfiles startup,devops,1,2,pooja agarwal,devopstooling,devops,progress
+unable start sourcetree updating older version,backend,4,1,nikhil singh,infrasupport,ops,unknown
+keesp asking github login,backend,3,2,brian kim,mobileapp,research,unknown
+dark theme history changed file displayed correctly,backend,4,2,reema desai,infrasupport,software,done
+unable know time pm,backend,3,5,alice johnson,devopstooling,ops,unknown
+fix git buffer overflow cve cve,testing,4,2,pooja agarwal,backendapi,mlmodel,unknown
+ability update pull repos,backend,4,5,pooja agarwal,mobileapp,software,done
+failed start window update,ai,2,1,pretty,mobileapp,ops,done
+history view column size madness,backend,1,4,shraddha,aiengine,software,unknown
+upadate embedded git binary create new release,backend,2,4,pooja agarwal,aiengine,software,unknown
+failed update,ai,4,1,krishna,web portal,devops,unknown
+broken link,backend,3,1,alice johnson,web portal,software,done
+unable log sourcetree,ai,2,2,nikhil singh,devopstooling,mlmodel,unknown
+app freeze display responding titlebar constantly,data science,3,1,brian kim,web portal,research,unknown
+adding lot file sourcetree unresponsive long time,backend,2,1,nikhil singh,backendapi,software,unknown
+sourcetree crash soon start,backend,1,2,alice johnson,aiengine,ops,review
+sourcetree crash shortly launching application,backend,3,4,alice johnson,mobileapp,software,unknown
+pull push fails atlassian logon window open sourcetree push,ai,1,2,alice johnson,devopstooling,devops,review
+left zone sourcetree workspace list branch scroll top refresh,backend,1,5,krishna,aiengine,software,unknown
+sort remote repository dropdown list item,backend,3,5,alice johnson,aiengine,software,done
+file expands file name different selected custom action,devops,4,4,alice johnson,web portal,devops,progress
+maximized sourcetree window cover taskbar hidden taskbar left screen,frontend,3,2,shraddha,aiengine,research,unknown
+error creating pull request sourcetree,testing,4,2,jatin raj,infrasupport,software,unknown
+add better support github enterprise personal access token pat,data science,1,4,nikhil singh,backendapi,research,unknown
+diff view show mercurial repository,ai,1,5,pooja agarwal,mobileapp,mlmodel,review
+sourcetree reproducable fails basic use case open working directory,ai,3,5,pooja agarwal,devopstooling,software,unknown
+upgrade failing,ai,4,5,jatin raj,mobileapp,mlmodel,unknown
+diff panel showing change,backend,3,2,alice johnson,aiengine,software,progress
+allow unstaging line hunk new file,backend,2,2,brian kim,mobileapp,software,unknown
+sourcetree crash trying clone repository,backend,2,4,shraddha,aiengine,software,progress
+update sourcetree window fails,ai,4,5,nikhil singh,mobileapp,devops,review
+wrong translation branch italian,backend,3,1,pretty,backendapi,software,progress
+allow show repository pending change,ai,4,2,brian kim,backendapi,mlmodel,unknown
+sourcetree window size greater available space maximized mode go behind widndows task bar,ai,3,5,brian kim,backendapi,software,review
+cant start sourcetree updating,devops,2,5,reema desai,aiengine,devops,review
+error updating,testing,4,1,alice johnson,web portal,software,unknown
+sourcetree showing diff say select file view diff,ai,4,5,nikhil singh,backendapi,mlmodel,unknown
+digital certificate validity period expired,data science,1,1,alice johnson,aiengine,research,done
+interactive rebase window keep resizing,data science,4,2,reema desai,mobileapp,research,unknown
+signing certificate expired,devops,4,4,pooja agarwal,infrasupport,devops,review
+upgrade,backend,1,4,nikhil singh,web portal,software,done
+colour code remote local repository differently,backend,3,5,pooja agarwal,web portal,software,unknown
+sourcetree seems positive agenttesla,backend,3,4,alice johnson,mobileapp,software,progress
+sourcetree installer failed start systemmanagementmanagementexception invalid class,ai,3,5,reema desai,web portal,software,done
+update,data science,3,4,pooja agarwal,aiengine,research,done
+move amend latest commit checkbox push change immediately checkbox,testing,3,5,jatin raj,web portal,mlmodel,unknown
+give back ability stage multiple file drag drop,backend,2,5,shraddha,web portal,software,unknown
+sourcetree support website link mac version suggestion bug,testing,1,1,reema desai,infrasupport,software,progress
+update fails sourcetree,ai,2,2,shraddha,backendapi,research,progress
+test bug,testing,1,2,reema desai,aiengine,mlmodel,progress
+source tree application crash opening,ai,2,2,krishna,aiengine,mlmodel,unknown
+sorcetree installing,ai,1,4,reema desai,web portal,mlmodel,done
+update sourcetree,backend,4,2,nikhil singh,infrasupport,ops,progress
+update fails method found exception,ai,1,1,pooja agarwal,devopstooling,software,done
+pull button causing issue unable pull change,frontend,3,5,alice johnson,web portal,research,unknown
+wake sleep,backend,1,2,alice johnson,aiengine,software,done
+onprem devops repo wont connect,backend,3,1,alice johnson,backendapi,software,unknown
+nestedgrouped tab submodules,backend,2,5,alice johnson,mobileapp,software,done
+allow multiple user profile quick selection via toolbar,frontend,2,4,pretty,mobileapp,software,unknown
+software update fails,ai,2,4,reema desai,mobileapp,software,unknown
+update v fails,ai,4,2,alice johnson,backendapi,research,unknown
+update work v v,backend,2,5,jatin raj,mobileapp,software,progress
+update crash leaf sourcetree unusable,devops,3,1,brian kim,web portal,devops,unknown
+update impossible,backend,2,1,shraddha,backendapi,ops,unknown
+source tree install fails,ai,4,1,jatin raj,backendapi,software,unknown
+portablegcmstz,data science,2,4,brian kim,aiengine,research,progress
+update fails,ai,2,5,alice johnson,devopstooling,software,unknown
+upgrade fails window,ai,3,5,pooja agarwal,infrasupport,ops,done
+error messagebox shown conflict git cherry pick,testing,1,5,krishna,web portal,software,review
+cascadia code selected font weight ignored,backend,3,4,pooja agarwal,devopstooling,software,review
+log selected specify selected revision commandline well,backend,2,4,pooja agarwal,infrasupport,software,review
+option group tab workspace,data science,2,4,alice johnson,backendapi,research,progress
+support using window built openssh,frontend,1,4,brian kim,devopstooling,software,progress
+mercurial push change immediatly default always grayed,data science,2,4,pooja agarwal,infrasupport,research,progress
+sourcetreeappcom web site point wrong version,backend,2,2,jatin raj,aiengine,software,progress
+update crash,ai,2,5,pooja agarwal,mobileapp,mlmodel,done
+window position restored higher shut,devops,4,5,reema desai,backendapi,devops,done
+cant download latest update,testing,2,4,alice johnson,backendapi,research,unknown
+bad line length error since latest sourcetree update,testing,3,1,pooja agarwal,web portal,research,progress
+fake version sourcetree,ai,2,1,pooja agarwal,backendapi,mlmodel,unknown
+resolving conflict multiple file resolve top file,devops,4,2,brian kim,devopstooling,devops,unknown
+allow empty commits,backend,2,4,alice johnson,web portal,software,unknown
+authentication error stash bitbucket server,testing,3,1,alice johnson,web portal,software,progress
+useless popup keep coming back heroku login,backend,3,1,jatin raj,web portal,software,done
+dropdown organization repos blank,backend,4,2,nikhil singh,devopstooling,software,progress
+update beta beta fails,ai,1,2,jatin raj,backendapi,mlmodel,done
+note reset branch commit,backend,2,4,brian kim,mobileapp,software,done
+sourcetree crash startup,backend,4,1,krishna,web portal,software,unknown
+sourcetree pushing remote repo using embedded git stuck adding server rsa fingerprint,backend,2,4,shraddha,devopstooling,ops,done
+git mv command working properly folder renaming,testing,4,4,jatin raj,aiengine,software,unknown
+staging modified file name long removing file git system,backend,3,1,krishna,backendapi,software,done
+add support authentication method,backend,1,4,reema desai,aiengine,software,done
+internal tab dont align tab stop diff view,ai,3,4,alice johnson,web portal,mlmodel,unknown
+context menu text visible dark mode,frontend,4,4,alice johnson,infrasupport,ops,unknown
+push change branch,backend,2,2,shraddha,backendapi,software,progress
+crash clonning repo,backend,3,4,alice johnson,mobileapp,software,progress
+custom action command line,backend,3,5,pooja agarwal,web portal,software,unknown
+random crash starting new gitflow feature,backend,4,1,brian kim,backendapi,software,done
+clone repo,devops,2,2,reema desai,mobileapp,devops,unknown
+sort remote repository,backend,1,2,shraddha,infrasupport,software,unknown
+date stash,backend,4,2,brian kim,infrasupport,software,progress
+sourcetree trust internal ca available o level,ai,3,5,reema desai,aiengine,software,unknown
+unable use system mercurial sourcetree window,backend,1,5,brian kim,infrasupport,software,done
+sourcetree laptop recognize github repository try clone work window pc laptop window setting setup wont recognize url wont show organization repository,backend,4,4,jatin raj,web portal,software,review
+sourcetree constantly display login popup user attempt perform operation,backend,3,1,reema desai,web portal,software,review
+puttyexe plinkexe certificate expired,backend,2,1,pooja agarwal,devopstooling,software,progress
+group multiple git project tab workspace,ai,3,2,jatin raj,backendapi,mlmodel,progress
+source close whenever trying add new account clone new repository,devops,3,1,jatin raj,web portal,devops,unknown
+git add issue,testing,3,4,jatin raj,aiengine,software,review
+search local repository tab,devops,3,1,alice johnson,backendapi,devops,review
+support cr line break diff view,backend,4,1,jatin raj,backendapi,software,review
+sourcetree logon failed window,ai,3,2,reema desai,infrasupport,devops,unknown
+sourcetree updating remote repository,ai,1,1,nikhil singh,infrasupport,mlmodel,progress
+sourcetree crash immediately doesnt install window,backend,2,5,jatin raj,web portal,software,unknown
+dedinfosystemmanagementmanagementstatusâ â systemmanagementmanagementobjectcollectionmanagementobjectenumeratormovenextâ â sourcetreeutilswindowsoshelpergetwindowsversionâ â sourcetreeappctorâ â sourcetreeappmainevent xmlevent xmlns systemâ â provider namenet runtime â â eventid qualifierseventidâ â versionversionâ â levellevelâ â tasktaskâ â opcodeopcodeâ â keywordsxkeywordsâ â timecreated systemtimetz â â eventrecordideventrecordidâ â correlation â â execution processid threadid â â channelapplicationchannelâ â computernaahcotngroupcomputerâ â security â systemâ eventdataâ â dataapplication sourcetreeexeframework version vdescription process terminated due unhandled exceptionexception info systemmanagementmanagementexceptionâ â systemmanagementmanagementexceptionthrowwithextendedinfosystemmanagementmanagementstatusâ â systemmanagementmanagementobjectcollectionmanagementobjectenumeratormovenextâ â sourcetreeutilswindowsoshelpergetwindowsversionâ â sourcetreeappctorâ â sourcetreeappmaindataâ eventdataevent,ai,4,2,brian kim,devopstooling,devops,done
+remote repository search working project key part project name,testing,3,1,pooja agarwal,aiengine,ops,unknown
+nonenglish encoding display error,testing,4,2,reema desai,web portal,mlmodel,done
+make diff view async order lock ui,frontend,1,5,shraddha,backendapi,mlmodel,unknown
+add include untracked file checkbox stash change dialog,ai,2,1,brian kim,backendapi,mlmodel,review
+push upgrading,data science,4,1,alice johnson,web portal,research,progress
+cloning repo github using personal access token pat,backend,1,5,brian kim,aiengine,software,unknown
+access hidden start bar source tree maximized full screen,frontend,4,1,brian kim,web portal,ops,progress
+user rearrange repository located folder local repository window,backend,2,1,alice johnson,infrasupport,software,review
+local repos organized folder sourcetree window,backend,1,5,pretty,web portal,software,progress
+support using multiple sshkeys sourcetree interface,devops,2,1,alice johnson,web portal,devops,done
+ux,backend,4,4,krishna,devopstooling,software,progress
+amending commit involve popup,devops,3,2,brian kim,aiengine,devops,progress
+restore amend checkbox,backend,1,2,alice johnson,infrasupport,software,unknown
+credentialhelperselector prompt totally confusing,backend,2,4,alice johnson,mobileapp,software,review
+potential zexe vulnerability cve,devops,1,2,alice johnson,web portal,devops,progress
+repair stash external diff diff tool custom,ai,2,2,alice johnson,aiengine,software,unknown
+support previewing common image format,backend,1,5,jatin raj,aiengine,software,progress
+error,testing,2,2,alice johnson,infrasupport,research,done
+add better support githubcom personal access token pat,backend,1,5,reema desai,backendapi,software,done
+toolbar rebase child source tree window git push f cli notification appears push pull,devops,1,2,alice johnson,mobileapp,devops,review
+sourcetree keep crashing,backend,3,1,alice johnson,web portal,software,unknown
+add big continue rebase button screen resolving conflict,frontend,3,4,brian kim,aiengine,research,progress
+copy paste history take age,backend,3,4,pooja agarwal,web portal,software,unknown
+sourcetree keep crashing,backend,2,2,jatin raj,aiengine,software,review
+cant clone repository,ai,2,5,nikhil singh,web portal,mlmodel,unknown
+jump history commit,backend,4,4,reema desai,mobileapp,software,unknown
+cve sharpcompressdll,devops,4,1,brian kim,backendapi,devops,progress
+horizontal scroll mousewheel event,ai,2,1,krishna,web portal,mlmodel,review
+performance magnitude certain ssds port,ai,4,1,jatin raj,backendapi,software,unknown
+gitlfs supported,backend,3,4,reema desai,web portal,software,progress
+context menu slow large repository many branch,data science,4,4,alice johnson,backendapi,research,unknown
+use bitbucket app password source tree,backend,2,5,shraddha,infrasupport,devops,progress
+sourcetree shortcut start path invalid,ai,4,1,reema desai,web portal,mlmodel,done
+log selected fails show cause full crash,ai,2,5,alice johnson,mobileapp,ops,progress
+open multiple repos name,data science,1,2,brian kim,web portal,research,unknown
+keep losing credential,backend,4,5,reema desai,web portal,software,progress
+allow multiselect cherrypick using interactive rebase,data science,2,4,reema desai,web portal,research,unknown
+clone remote failure validateaccept remote repository path,ai,4,5,reema desai,infrasupport,software,review
+branch longer fetched remote,backend,4,5,reema desai,infrasupport,software,unknown
+source tree closing adding new clone,backend,4,2,alice johnson,aiengine,software,done
+sourcetree update broke authentication,backend,1,5,nikhil singh,web portal,software,progress
+try open xaml file internet explorer,ai,2,1,jatin raj,mobileapp,mlmodel,progress
+update embedded git v window sourcetree v,backend,3,2,jatin raj,web portal,software,unknown
+sourcetree window crash second,backend,2,5,shraddha,backendapi,software,review
+add confirm aborting rebase,backend,3,5,alice johnson,infrasupport,software,unknown
+remote repository listing repository,backend,3,1,pooja agarwal,web portal,software,progress
+automatic refresh oauth token,backend,2,4,brian kim,infrasupport,devops,review
+app crash trying add existing repo,data science,1,1,jatin raj,web portal,research,unknown
+show full project name top bar,data science,2,2,shraddha,aiengine,research,unknown
+force push work anymore,backend,1,1,nikhil singh,infrasupport,software,unknown
+window context menu color dark theme,backend,4,1,pretty,backendapi,software,progress
+sync repository url certification atlssian accountor cloud,backend,3,1,pooja agarwal,mobileapp,software,done
+support checkout file version log view,backend,1,2,pooja agarwal,web portal,software,progress
+clone bitbucket repo,backend,4,1,alice johnson,web portal,software,review
+untracked branch pushed,devops,1,1,alice johnson,backendapi,devops,review
+wrong base encoding sourcetree authentication failed password contains special character â§ german umlaut,ai,3,4,pretty,aiengine,mlmodel,unknown
+checkbox push change immediately greyed activated,data science,1,5,pooja agarwal,aiengine,research,progress
+push screen show tracked branch,frontend,4,4,brian kim,aiengine,mlmodel,unknown
+app passsword work get project list read remote directory,backend,2,4,nikhil singh,mobileapp,software,unknown
+ability customize font size interface,data science,4,4,reema desai,backendapi,research,done
+cant clone bitbucket private repo sourcetree,backend,3,1,nikhil singh,devopstooling,software,progress
+tab show restart sourcetree,backend,2,4,alice johnson,mobileapp,software,unknown
+add custom action,backend,4,5,shraddha,mobileapp,software,unknown
+execute sourcetree install,backend,4,5,pretty,backendapi,software,done
+push extremely slow,backend,4,2,nikhil singh,mobileapp,software,progress
+bitbucket oauth basic authentication working following resolution step,testing,1,1,brian kim,aiengine,devops,unknown
+window start halfway screen multiple screen,frontend,2,2,pretty,backendapi,software,progress
+select account use cloning repository,backend,3,4,jatin raj,mobileapp,software,unknown
+sourcetree close soon application start,backend,4,1,alice johnson,devopstooling,software,done
+resolve conflict minetheirs popping stash confirm commit id last commit,data science,3,2,alice johnson,devopstooling,research,unknown
+app password working overseas user,testing,2,2,nikhil singh,aiengine,devops,review
+custom action bug happened version trustedtester,testing,4,2,shraddha,aiengine,devops,progress
+navigate back forward,backend,4,2,alice johnson,infrasupport,software,unknown
+exception tracking lf extension,devops,1,4,krishna,devopstooling,devops,progress
+make easier see added file,devops,2,5,alice johnson,devopstooling,devops,unknown
+branch arrangement,backend,3,4,brian kim,web portal,software,progress
+selected commit reset dragging sourcetree display,backend,3,5,nikhil singh,devopstooling,software,done
+old version pageant included sourcetree cause key loss,frontend,2,4,reema desai,mobileapp,software,unknown
+default production branch gitflow main master,ai,2,1,reema desai,aiengine,mlmodel,unknown
+oauth fails unable get secret,ai,4,2,brian kim,backendapi,mlmodel,unknown
+sourcetree window app crash upon launch,backend,4,4,brian kim,aiengine,software,review
+launch ssh agent fails code system git openssh,ai,4,4,brian kim,backendapi,mlmodel,unknown
+case sensitivity,devops,1,5,nikhil singh,devopstooling,devops,unknown
+sourcetree error many invalid password attempt requested url returned error,testing,2,5,pretty,web portal,ops,unknown

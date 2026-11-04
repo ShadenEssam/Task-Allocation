@@ -1,0 +1,1138 @@
+[
+  {
+    "task_name": "Build login API endpoint",
+    "task_deadline": "4",
+    "task_priority": "4",
+    "ranking": [
+      {
+        "member_name": "jatin raj",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 65.0,
+        "reason": "Has light workload and high priority"
+      },
+      {
+        "member_name": "reema desai",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 65.0,
+        "reason": "Has light workload and high priority"
+      },
+      {
+        "member_name": "alice johnson",
+        "current_workload": 0,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 57.0,
+        "reason": "Has very light workload and high priority"
+      },
+      {
+        "member_name": "pretty",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 27.0,
+        "reason": "Has medium workload and high priority"
+      },
+      {
+        "member_name": "shraddha",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 22.8,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "krishna",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 14.8,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "nikhil singh",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 18.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "pooja agarwal",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 18.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "brian kim",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 18.0,
+        "reason": "Has medium workload and high priority"
+      }
+    ],
+    "explanation": "Ranked members based on deadline feasibility and workload"
+  },
+  {
+    "task_name": "Set up CI/CD pipeline",
+    "task_deadline": "3",
+    "task_priority": "4",
+    "ranking": [
+      {
+        "member_name": "jatin raj",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "1-2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 85.0,
+        "reason": "Has light workload and high priority"
+      },
+      {
+        "member_name": "reema desai",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "1-2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 85.0,
+        "reason": "Has light workload and high priority"
+      },
+      {
+        "member_name": "alice johnson",
+        "current_workload": 0,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "1-2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 85.0,
+        "reason": "Has light workload and high priority"
+      },
+      {
+        "member_name": "pretty",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 60.0,
+        "reason": "Has medium workload and medium priority"
+      },
+      {
+        "member_name": "brian kim",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 60.0,
+        "reason": "Has medium workload and medium priority"
+      },
+      {
+        "member_name": "shraddha",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 20.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "nikhil singh",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 20.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "pooja agarwal",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 20.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "krishna",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 20.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "brian kim",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 60.0,
+        "reason": "Has medium workload and medium priority"
+      }
+    ],
+    "explanation": "Ranked team members based on deadline feasibility and workload"
+  },
+  {
+    "task_name": "Design onboarding screen",
+    "task_deadline": "5",
+    "task_priority": "3",
+    "ranking": [
+      {
+        "member_name": "alice johnson",
+        "current_workload": 0,
+        "max_capacity": 5.0,
+        "availability": "high",
+        "estimated_completion_time": "1-2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 65.0,
+        "reason": "Has light workload and moderate deadline"
+      },
+      {
+        "member_name": "reema desai",
+        "current_workload": 1,
+        "max_capacity": 5.0,
+        "availability": "high",
+        "estimated_completion_time": "1-2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 65.0,
+        "reason": "Has light workload and moderate deadline"
+      },
+      {
+        "member_name": "jatin raj",
+        "current_workload": 1,
+        "max_capacity": 5.0,
+        "availability": "high",
+        "estimated_completion_time": "1-2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 65.0,
+        "reason": "Has light workload and moderate deadline"
+      },
+      {
+        "member_name": "pretty",
+        "current_workload": 2,
+        "max_capacity": 5.0,
+        "availability": "medium",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 55.0,
+        "reason": "Has moderate workload and moderate deadline"
+      },
+      {
+        "member_name": "brian kim",
+        "current_workload": 2,
+        "max_capacity": 5.0,
+        "availability": "medium",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 55.0,
+        "reason": "Has moderate workload and moderate deadline"
+      },
+      {
+        "member_name": "shraddha",
+        "current_workload": 3,
+        "max_capacity": 5.0,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 15.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "nikhil singh",
+        "current_workload": 3,
+        "max_capacity": 5.0,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 15.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "pooja agarwal",
+        "current_workload": 3,
+        "max_capacity": 5.0,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 15.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "krishna",
+        "current_workload": 3,
+        "max_capacity": 5.0,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 15.0,
+        "reason": "Overloaded and cannot meet deadline"
+      }
+    ],
+    "explanation": "Ranked members based on workload and deadline feasibility"
+  },
+  {
+    "task_name": "Train sentiment analysis model",
+    "task_deadline": "7",
+    "task_priority": "2",
+    "ranking": [
+      {
+        "member_name": "jatin raj",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 65.0,
+        "reason": "Has light workload but tight deadline"
+      },
+      {
+        "member_name": "reema desai",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 65.0,
+        "reason": "Has light workload but tight deadline"
+      },
+      {
+        "member_name": "alice johnson",
+        "current_workload": 0,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 57.0,
+        "reason": "Has very light workload"
+      },
+      {
+        "member_name": "pooja agarwal",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "4-5 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 18.0,
+        "reason": "Overloaded, cannot take this task"
+      },
+      {
+        "member_name": "nikhil singh",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "4-5 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 18.0,
+        "reason": "Overloaded, cannot take this task"
+      },
+      {
+        "member_name": "shraddha",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "4-5 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 18.0,
+        "reason": "Overloaded, cannot take this task"
+      },
+      {
+        "member_name": "krishna",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "4-5 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 18.0,
+        "reason": "Overloaded, cannot take this task"
+      },
+      {
+        "member_name": "brian kim",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 18.0,
+        "reason": "Has moderate workload"
+      },
+      {
+        "member_name": "pretty",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 18.0,
+        "reason": "Has moderate workload"
+      }
+    ],
+    "explanation": "Ranked members based on deadline feasibility and workload"
+  },
+  {
+    "task_name": "Fix crash on app startup",
+    "task_deadline": "1",
+    "task_priority": "5",
+    "ranking": [
+      {
+        "member_name": "jatin raj",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "1 day",
+        "can_meet_deadline": true,
+        "urgency_level": "critical",
+        "score": 65.0,
+        "reason": "Has light workload and can meet deadline"
+      },
+      {
+        "member_name": "reema desai",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "1 day",
+        "can_meet_deadline": true,
+        "urgency_level": "critical",
+        "score": 65.0,
+        "reason": "Has light workload and can meet deadline"
+      },
+      {
+        "member_name": "alice johnson",
+        "current_workload": 0,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "1 day",
+        "can_meet_deadline": true,
+        "urgency_level": "critical",
+        "score": 60.0,
+        "reason": "Has very light workload and can meet deadline"
+      },
+      {
+        "member_name": "brian kim",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "1-2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "critical",
+        "score": 55.0,
+        "reason": "Has medium workload and can meet deadline"
+      },
+      {
+        "member_name": "pretty",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "1-2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "critical",
+        "score": 55.0,
+        "reason": "Has medium workload and can meet deadline"
+      },
+      {
+        "member_name": "nikhil singh",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": false,
+        "urgency_level": "critical",
+        "score": 20.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "pooja agarwal",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": false,
+        "urgency_level": "critical",
+        "score": 20.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "shraddha",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": false,
+        "urgency_level": "critical",
+        "score": 20.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "krishna",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": false,
+        "urgency_level": "critical",
+        "score": 20.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "brian kim",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "1-2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "critical",
+        "score": 50.0,
+        "reason": "Has medium workload and can meet deadline"
+      },
+      {
+        "member_name": "pretty",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "1-2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "critical",
+        "score": 50.0,
+        "reason": "Has medium workload and can meet deadline"
+      },
+      {
+        "member_name": "pooja agarwal",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": false,
+        "urgency_level": "critical",
+        "score": 10.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "shraddha",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": false,
+        "urgency_level": "critical",
+        "score": 10.0,
+        "reason": "Overloaded and cannot meet deadline"
+      },
+      {
+        "member_name": "krishna",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": false,
+        "urgency_level": "critical",
+        "score": 10.0,
+        "reason": "Overloaded and cannot meet deadline"
+      }
+    ],
+    "explanation": "Ranked members based on deadline feasibility and workload"
+  },
+  {
+    "task_name": "Create sales dashboard",
+    "task_deadline": "5",
+    "task_priority": "3",
+    "ranking": [
+      {
+        "member_name": "jatin raj",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 65.0,
+        "reason": "Has light workload and moderate deadline"
+      },
+      {
+        "member_name": "reema desai",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 65.0,
+        "reason": "Has light workload and moderate deadline"
+      },
+      {
+        "member_name": "alice johnson",
+        "current_workload": 0,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 65.0,
+        "reason": "Has light workload and moderate deadline"
+      },
+      {
+        "member_name": "pretty",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 55.0,
+        "reason": "Has moderate workload and moderate deadline"
+      },
+      {
+        "member_name": "brian kim",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 55.0,
+        "reason": "Has moderate workload and moderate deadline"
+      },
+      {
+        "member_name": "shraddha",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 25.0,
+        "reason": "Has high workload and tight deadline"
+      },
+      {
+        "member_name": "krishna",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 25.0,
+        "reason": "Has high workload and tight deadline"
+      },
+      {
+        "member_name": "nikhil singh",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 25.0,
+        "reason": "Has high workload and tight deadline"
+      },
+      {
+        "member_name": "pooja agarwal",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "medium",
+        "score": 25.0,
+        "reason": "Has high workload and tight deadline"
+      }
+    ],
+    "explanation": "Based on workload and deadline, the ranking is as follows: jatin raj, reema desai, alice johnson, pretty, brian kim, shraddha, krishna, nikhil singh, pooja agarwal"
+  },
+  {
+    "task_name": "Deploy app to AWS",
+    "task_deadline": "3",
+    "task_priority": "4",
+    "ranking": [
+      {
+        "member_name": "jatin raj",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 65.0,
+        "reason": "Has light workload and high priority"
+      },
+      {
+        "member_name": "reema desai",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 65.0,
+        "reason": "Has light workload and high priority"
+      },
+      {
+        "member_name": "alice johnson",
+        "current_workload": 0,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 65.0,
+        "reason": "Has light workload and high priority"
+      },
+      {
+        "member_name": "pretty",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 55.0,
+        "reason": "Has medium workload and high priority"
+      },
+      {
+        "member_name": "brian kim",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 55.0,
+        "reason": "Has medium workload and high priority"
+      },
+      {
+        "member_name": "shraddha",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 35.0,
+        "reason": "Has high workload and medium priority"
+      },
+      {
+        "member_name": "krishna",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 35.0,
+        "reason": "Has high workload and medium priority"
+      },
+      {
+        "member_name": "nikhil singh",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 35.0,
+        "reason": "Has high workload and medium priority"
+      },
+      {
+        "member_name": "pooja agarwal",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 35.0,
+        "reason": "Has high workload and medium priority"
+      }
+    ],
+    "explanation": "Ranked members based on workload and deadline feasibility"
+  },
+  {
+    "task_name": "Migrate database to PostgreSQL",
+    "task_deadline": "4",
+    "task_priority": "3",
+    "ranking": [
+      {
+        "member_name": "alice johnson",
+        "current_workload": 0,
+        "max_capacity": 5.0,
+        "availability": "high",
+        "estimated_completion_time": "2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 65.0,
+        "reason": "Has light workload"
+      },
+      {
+        "member_name": "jatin raj",
+        "current_workload": 1,
+        "max_capacity": 5.0,
+        "availability": "high",
+        "estimated_completion_time": "2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 63.0,
+        "reason": "Has light workload"
+      },
+      {
+        "member_name": "reema desai",
+        "current_workload": 1,
+        "max_capacity": 5.0,
+        "availability": "high",
+        "estimated_completion_time": "2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 63.0,
+        "reason": "Has light workload"
+      },
+      {
+        "member_name": "pretty",
+        "current_workload": 2,
+        "max_capacity": 5.0,
+        "availability": "medium",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 59.0,
+        "reason": "Has moderate workload"
+      },
+      {
+        "member_name": "brian kim",
+        "current_workload": 2,
+        "max_capacity": 5.0,
+        "availability": "medium",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": true,
+        "urgency_level": "high",
+        "score": 59.0,
+        "reason": "Has moderate workload"
+      },
+      {
+        "member_name": "shraddha",
+        "current_workload": 3,
+        "max_capacity": 5.0,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 0.0,
+        "reason": "Overloaded, cannot take this task"
+      },
+      {
+        "member_name": "nikhil singh",
+        "current_workload": 3,
+        "max_capacity": 5.0,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 0.0,
+        "reason": "Overloaded, cannot take this task"
+      },
+      {
+        "member_name": "pooja agarwal",
+        "current_workload": 3,
+        "max_capacity": 5.0,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 0.0,
+        "reason": "Overloaded, cannot take this task"
+      },
+      {
+        "member_name": "krishna",
+        "current_workload": 3,
+        "max_capacity": 5.0,
+        "availability": "low",
+        "estimated_completion_time": "3-4 days",
+        "can_meet_deadline": false,
+        "urgency_level": "high",
+        "score": 0.0,
+        "reason": "Overloaded, cannot take this task"
+      }
+    ],
+    "explanation": "Task assigned to members with light workload and moderate deadline feasibility"
+  },
+  {
+    "task_name": "Write API documentation",
+    "task_deadline": "6",
+    "task_priority": "2",
+    "ranking": [
+      {
+        "member_name": "alice johnson",
+        "current_workload": 0,
+        "max_capacity": 5.0,
+        "availability": "high",
+        "estimated_completion_time": "in 6 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 65.0,
+        "reason": "Has light workload and moderate deadline"
+      },
+      {
+        "member_name": "reema desai",
+        "current_workload": 1,
+        "max_capacity": 5.0,
+        "availability": "high",
+        "estimated_completion_time": "in 6 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 63.0,
+        "reason": "Has light workload and moderate deadline"
+      },
+      {
+        "member_name": "jatin raj",
+        "current_workload": 1,
+        "max_capacity": 5.0,
+        "availability": "high",
+        "estimated_completion_time": "in 6 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 63.0,
+        "reason": "Has light workload and moderate deadline"
+      },
+      {
+        "member_name": "pretty",
+        "current_workload": 2,
+        "max_capacity": 5.0,
+        "availability": "medium",
+        "estimated_completion_time": "in 6 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 59.0,
+        "reason": "Has moderate workload and moderate deadline"
+      },
+      {
+        "member_name": "brian kim",
+        "current_workload": 2,
+        "max_capacity": 5.0,
+        "availability": "medium",
+        "estimated_completion_time": "in 6 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 59.0,
+        "reason": "Has moderate workload and moderate deadline"
+      },
+      {
+        "member_name": "shraddha",
+        "current_workload": 3,
+        "max_capacity": 5.0,
+        "availability": "low",
+        "estimated_completion_time": "in 6 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 45.0,
+        "reason": "Has heavy workload and flexible deadline"
+      },
+      {
+        "member_name": "nikhil singh",
+        "current_workload": 3,
+        "max_capacity": 5.0,
+        "availability": "low",
+        "estimated_completion_time": "in 6 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 45.0,
+        "reason": "Has heavy workload and flexible deadline"
+      },
+      {
+        "member_name": "pooja agarwal",
+        "current_workload": 3,
+        "max_capacity": 5.0,
+        "availability": "low",
+        "estimated_completion_time": "in 6 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 45.0,
+        "reason": "Has heavy workload and flexible deadline"
+      },
+      {
+        "member_name": "krishna",
+        "current_workload": 3,
+        "max_capacity": 5.0,
+        "availability": "low",
+        "estimated_completion_time": "in 6 days",
+        "can_meet_deadline": true,
+        "urgency_level": "medium",
+        "score": 45.0,
+        "reason": "Has heavy workload and flexible deadline"
+      }
+    ],
+    "explanation": "Based on workload and deadline, the ranking is as follows: Alice, Reema, Jatin, Pretty, Brian, Shraddha, Nikhil, Pooja, Krishna"
+  },
+  {
+    "task_name": "Plan next sprint backlog",
+    "task_deadline": "2",
+    "task_priority": "1",
+    "ranking": [
+      {
+        "member_name": "alice johnson",
+        "current_workload": 0,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "1 day",
+        "can_meet_deadline": true,
+        "urgency_level": "low",
+        "score": 65.0,
+        "reason": "Has light workload and high priority"
+      },
+      {
+        "member_name": "reema desai",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "1 day",
+        "can_meet_deadline": true,
+        "urgency_level": "low",
+        "score": 63.0,
+        "reason": "Has light workload and high priority"
+      },
+      {
+        "member_name": "jatin raj",
+        "current_workload": 1,
+        "max_capacity": 5,
+        "availability": "high",
+        "estimated_completion_time": "1 day",
+        "can_meet_deadline": true,
+        "urgency_level": "low",
+        "score": 63.0,
+        "reason": "Has light workload and high priority"
+      },
+      {
+        "member_name": "pretty",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "1-2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "low",
+        "score": 59.0,
+        "reason": "Has medium workload and high priority"
+      },
+      {
+        "member_name": "brian kim",
+        "current_workload": 2,
+        "max_capacity": 5,
+        "availability": "medium",
+        "estimated_completion_time": "1-2 days",
+        "can_meet_deadline": true,
+        "urgency_level": "low",
+        "score": 59.0,
+        "reason": "Has medium workload and high priority"
+      },
+      {
+        "member_name": "shraddha",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": false,
+        "urgency_level": "low",
+        "score": 35.0,
+        "reason": "Has high workload and low priority"
+      },
+      {
+        "member_name": "nikhil singh",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": false,
+        "urgency_level": "low",
+        "score": 35.0,
+        "reason": "Has high workload and low priority"
+      },
+      {
+        "member_name": "pooja agarwal",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": false,
+        "urgency_level": "low",
+        "score": 35.0,
+        "reason": "Has high workload and low priority"
+      },
+      {
+        "member_name": "krishna",
+        "current_workload": 3,
+        "max_capacity": 5,
+        "availability": "low",
+        "estimated_completion_time": "2-3 days",
+        "can_meet_deadline": false,
+        "urgency_level": "low",
+        "score": 35.0,
+        "reason": "Has high workload and low priority"
+      }
+    ],
+    "explanation": "Ranked team members based on deadline feasibility and workload"
+  }
+]
